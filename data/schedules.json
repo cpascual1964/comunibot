@@ -1,0 +1,871 @@
+[
+  {
+    "subject": "Lenguaje y Realización Sonora",
+    "code": "246",
+    "year": "1er Año",
+    "career": "Audiovisual",
+    "days": [
+      {
+        "day": "Lunes",
+        "times": [
+          "08:00 hs",
+          "12:00 hs"
+        ]
+      },
+      {
+        "day": "Miércoles",
+        "times": [
+          "08:00 hs"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Taller de Análisis, Integración y Práctica I (Experiencias)",
+    "code": "266 / 207 / 280",
+    "year": "1er Año",
+    "career": "Todas",
+    "days": [
+      {
+        "day": "Lunes",
+        "times": [
+          "10:00 hs (Audiovisual A)"
+        ]
+      },
+      {
+        "day": "Jueves",
+        "times": [
+          "14:00 hs (Periodismo)"
+        ]
+      },
+      {
+        "day": "Jueves",
+        "times": [
+          "18:00 hs (Institucional)"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Lenguajes y Discursividad Social",
+    "code": "205",
+    "year": "1er Año",
+    "career": "Común (3 carreras)",
+    "days": [
+      {
+        "day": "Lunes",
+        "times": [
+          "14:00 hs"
+        ]
+      },
+      {
+        "day": "Martes",
+        "times": [
+          "14:00 hs"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Géneros y Redacción Periodística",
+    "code": "206",
+    "year": "1er Año",
+    "career": "Común",
+    "days": [
+      {
+        "day": "Lunes",
+        "times": [
+          "16:00 hs"
+        ]
+      },
+      {
+        "day": "Miércoles",
+        "times": [
+          "16:00 hs"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Fotografía II",
+    "code": "208",
+    "year": "1er Año",
+    "career": "Audiovisual",
+    "days": [
+      {
+        "day": "Martes",
+        "times": [
+          "10:00 hs (Teórico)"
+        ]
+      },
+      {
+        "day": "Jueves",
+        "times": [
+          "10:00 hs",
+          "12:00 hs (Práctico)"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Lengua y Comunicación",
+    "code": "201",
+    "year": "1er Año",
+    "career": "Común (3 carreras)",
+    "days": [
+      {
+        "day": "Martes",
+        "times": [
+          "16:00 hs",
+          "18:00 hs"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Comunicación Visual",
+    "code": "222",
+    "year": "1er Año",
+    "career": "Audiovisual / Periodismo / Institucional",
+    "days": [
+      {
+        "day": "Miércoles",
+        "times": [
+          "10:00 hs (Teórico)"
+        ]
+      },
+      {
+        "day": "Viernes",
+        "times": [
+          "12:00 hs (Práctico)"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Introducción a la Teoría de la Comunicación",
+    "code": "200",
+    "year": "1er Año",
+    "career": "Común",
+    "days": [
+      {
+        "day": "Miércoles",
+        "times": [
+          "13:00 hs"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Teoría del Desarrollo",
+    "code": "6143",
+    "year": "1er Año",
+    "career": "Institucional",
+    "days": [
+      {
+        "day": "Miércoles",
+        "times": [
+          "18:00 hs"
+        ]
+      },
+      {
+        "day": "Jueves",
+        "times": [
+          "16:00 hs"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Teoría e Historia del Periodismo",
+    "code": "210",
+    "year": "1er Año",
+    "career": "Periodismo",
+    "days": [
+      {
+        "day": "Viernes",
+        "times": [
+          "10:00 hs"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Taller de Producción y Realización Televisiva",
+    "code": "216",
+    "year": "2do Año",
+    "career": "Común",
+    "days": [
+      {
+        "day": "Lunes",
+        "times": [
+          "12:00 hs"
+        ]
+      },
+      {
+        "day": "Martes",
+        "times": [
+          "14:00 hs"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Dimensiones Sociales de la Comunicación",
+    "code": "212",
+    "year": "2do Año",
+    "career": "Común",
+    "days": [
+      {
+        "day": "Lunes",
+        "times": [
+          "14:00 hs"
+        ]
+      },
+      {
+        "day": "Miércoles",
+        "times": [
+          "16:00 hs"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Comunicación en las Instituciones",
+    "code": "285",
+    "year": "2do Año",
+    "career": "Institucional",
+    "days": [
+      {
+        "day": "Lunes",
+        "times": [
+          "16:00 hs"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Taller de Análisis, Integración y Práctica II (Contextos)",
+    "code": "218 / 267 / 283",
+    "year": "2do Año",
+    "career": "Todas",
+    "days": [
+      {
+        "day": "Martes",
+        "times": [
+          "12:00 hs (Audiovisual)"
+        ]
+      },
+      {
+        "day": "Martes",
+        "times": [
+          "12:00 hs (Periodismo)"
+        ]
+      },
+      {
+        "day": "Miércoles",
+        "times": [
+          "12:00 hs (Institucional)"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Gestión de Proyectos Comunicacionales",
+    "code": "215",
+    "year": "2do Año",
+    "career": "Común",
+    "days": [
+      {
+        "day": "Martes",
+        "times": [
+          "16:00 hs (Profs. Galimberti / Pugliese)"
+        ]
+      },
+      {
+        "day": "Miércoles",
+        "times": [
+          "14:00 hs"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Tecnología Digital A",
+    "code": "251",
+    "year": "2do Año",
+    "career": "Audiovisual",
+    "days": [
+      {
+        "day": "Miércoles",
+        "times": [
+          "10:00 hs"
+        ]
+      },
+      {
+        "day": "Jueves",
+        "times": [
+          "12:00 hs"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Tecnología Digital B",
+    "code": "251",
+    "year": "2do Año",
+    "career": "Audiovisual",
+    "days": [
+      {
+        "day": "Jueves",
+        "times": [
+          "14:00 hs"
+        ]
+      },
+      {
+        "day": "Viernes",
+        "times": [
+          "14:00 hs"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Taller de Producción Periodística para Prensa y Digital",
+    "code": "221",
+    "year": "2do Año",
+    "career": "Periodismo",
+    "days": [
+      {
+        "day": "Jueves",
+        "times": [
+          "09:00 hs"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Comunicación, Empresa y Sistema Productivo",
+    "code": "286",
+    "year": "2do Año",
+    "career": "Institucional",
+    "days": [
+      {
+        "day": "Jueves",
+        "times": [
+          "10:00 hs"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Métodos y Herramientas del Trabajo en Comunicación Institucional",
+    "code": "292",
+    "year": "3er Año",
+    "career": "Institucional",
+    "days": [
+      {
+        "day": "Lunes",
+        "times": [
+          "10:00 hs"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Periodismo de Análisis y Opinión",
+    "code": "230",
+    "year": "3er Año",
+    "career": "Periodismo",
+    "days": [
+      {
+        "day": "Lunes",
+        "times": [
+          "12:00 hs (Prof. Fara)"
+        ]
+      },
+      {
+        "day": "Miércoles",
+        "times": [
+          "12:00 hs (Prof. Fara)"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Producción Televisiva",
+    "code": "253",
+    "year": "3er Año",
+    "career": "Audiovisual",
+    "days": [
+      {
+        "day": "Lunes",
+        "times": [
+          "14:00 hs (Prof. Rosa)"
+        ]
+      },
+      {
+        "day": "Miércoles",
+        "times": [
+          "14:00 hs (Prof. Rosa)"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Análisis del Discurso Audiovisual",
+    "code": "252",
+    "year": "3er Año",
+    "career": "Audiovisual",
+    "days": [
+      {
+        "day": "Martes",
+        "times": [
+          "09:00 hs (Profs. Asaad, Grüning, Savino)"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Comunicación y Desarrollo Social",
+    "code": "293",
+    "year": "3er Año",
+    "career": "Institucional",
+    "days": [
+      {
+        "day": "Martes",
+        "times": [
+          "10:00 hs (Prof. Antúnez)"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Diseño Editorial - Periodismo",
+    "code": "231",
+    "year": "3er Año",
+    "career": "Periodismo",
+    "days": [
+      {
+        "day": "Martes",
+        "times": [
+          "10:00 hs (Prof. Molina)"
+        ]
+      },
+      {
+        "day": "Viernes",
+        "times": [
+          "10:00 hs (Prof. Pascual)"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Metodología de la Investigación I",
+    "code": "6139",
+    "year": "3er Año",
+    "career": "Común",
+    "days": [
+      {
+        "day": "Martes",
+        "times": [
+          "13:00 hs (Prof. Cantú)"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Economía y Política de la Comunicación",
+    "code": "225",
+    "year": "3er Año",
+    "career": "Común",
+    "days": [
+      {
+        "day": "Martes",
+        "times": [
+          "16:00 hs (Prof. Cantú)"
+        ]
+      },
+      {
+        "day": "Jueves",
+        "times": [
+          "14:00 hs (Prof. Cantú)"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Taller de Análisis, Integración y Práctica III",
+    "code": "226 / 254 / 288",
+    "year": "3er Año",
+    "career": "Todas",
+    "days": [
+      {
+        "day": "Miércoles",
+        "times": [
+          "10:00 hs (Periodismo - Prof. Bosco)"
+        ]
+      },
+      {
+        "day": "Jueves",
+        "times": [
+          "10:00 hs (Cód. 254 - Prof. Asaad)"
+        ]
+      },
+      {
+        "day": "Viernes",
+        "times": [
+          "14:00 hs (Institucional - Prof. Balboa)"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Comunicación Comunitaria",
+    "code": "291",
+    "year": "3er Año",
+    "career": "Institucional",
+    "days": [
+      {
+        "day": "Miércoles",
+        "times": [
+          "16:00 hs (Prof. Galimberti)"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Taller de Producción Periodística Radiofónica",
+    "code": "228",
+    "year": "3er Año",
+    "career": "Periodismo",
+    "days": [
+      {
+        "day": "Jueves",
+        "times": [
+          "16:00 hs (Prof. Da Costa)"
+        ]
+      },
+      {
+        "day": "Viernes",
+        "times": [
+          "12:00 hs (Prof. Da Costa)"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Análisis Institucional",
+    "code": "289",
+    "year": "3er Año",
+    "career": "Institucional",
+    "days": [
+      {
+        "day": "Jueves",
+        "times": [
+          "16:00 hs (Prof. Quiroga)"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Periodismo Económico",
+    "code": "239 / 259",
+    "year": "4to Año",
+    "career": "Periodismo",
+    "days": [
+      {
+        "day": "Lunes",
+        "times": [
+          "10:00 hs (Prof. Leiggener)"
+        ]
+      },
+      {
+        "day": "Miércoles",
+        "times": [
+          "14:00 hs (Prof. Leiggener)"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Taller de Análisis, Integración y Práctica IV (Audiovisual)",
+    "code": "269",
+    "year": "4to Año",
+    "career": "Audiovisual",
+    "days": [
+      {
+        "day": "Lunes",
+        "times": [
+          "10:00 hs (Profs. Asaad, Grüning)"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Periodismo Político",
+    "code": "238",
+    "year": "4to Año",
+    "career": "Periodismo",
+    "days": [
+      {
+        "day": "Lunes",
+        "times": [
+          "12:00 hs (Prof. Vaca Narvaja)"
+        ]
+      },
+      {
+        "day": "Jueves",
+        "times": [
+          "14:00 hs (Prof. Vaca Narvaja)"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Taller de Realización 3 (Campaña)",
+    "code": "258",
+    "year": "4to Año",
+    "career": "Audiovisual",
+    "days": [
+      {
+        "day": "Lunes",
+        "times": [
+          "12:00 hs (Profs. Asaad, Pascual, Petenatti)"
+        ]
+      },
+      {
+        "day": "Miércoles",
+        "times": [
+          "14:00 hs (Profs. Asaad, Pascual, Petenatti)"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Opinión Pública",
+    "code": "237",
+    "year": "4to Año",
+    "career": "Periodismo",
+    "days": [
+      {
+        "day": "Lunes",
+        "times": [
+          "14:00 hs"
+        ]
+      },
+      {
+        "day": "Martes",
+        "times": [
+          "16:00 hs"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Diseño Editorial - Audiovisual",
+    "code": "231",
+    "year": "4to Año",
+    "career": "Audiovisual",
+    "days": [
+      {
+        "day": "Lunes",
+        "times": [
+          "14:00 hs (Prof. Molina)"
+        ]
+      },
+      {
+        "day": "Lunes",
+        "times": [
+          "16:00 hs (Profs. Pascual / Molina)"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Ética, Comunicación y Derecho",
+    "code": "6138",
+    "year": "4to Año",
+    "career": "Común",
+    "days": [
+      {
+        "day": "Lunes",
+        "times": [
+          "16:00 hs (Profs. Molina, Hirch)"
+        ]
+      },
+      {
+        "day": "Miércoles",
+        "times": [
+          "16:00 hs (Profs. Molina, Hirch)"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Taller de Periodismo Multimedia",
+    "code": "236",
+    "year": "4to Año",
+    "career": "Periodismo",
+    "days": [
+      {
+        "day": "Martes",
+        "times": [
+          "10:00 hs (Profs. Hurtado, Audrito)"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Taller de Análisis, Integración y Práctica IV (Institucional)",
+    "code": "295",
+    "year": "4to Año",
+    "career": "Institucional",
+    "days": [
+      {
+        "day": "Martes",
+        "times": [
+          "10:00 hs (Profs. Yañez, Galimberti)"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "REDES - Audiovisual / Institucional",
+    "code": "299 / 259",
+    "year": "4to Año",
+    "career": "Audiovisual / Institucional",
+    "days": [
+      {
+        "day": "Martes",
+        "times": [
+          "14:00 hs (Profs. Asaad, Thüer)"
+        ]
+      },
+      {
+        "day": "Jueves",
+        "times": [
+          "16:00 hs (Profs. Asaad, Thüer)"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Producción Comunicacional para la Intervención",
+    "code": "296",
+    "year": "4to Año",
+    "career": "Institucional",
+    "days": [
+      {
+        "day": "Miércoles",
+        "times": [
+          "10:00 hs (Prof. Pascual)"
+        ]
+      },
+      {
+        "day": "Jueves",
+        "times": [
+          "12:00 hs (Prof. Pascual)"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Comunicación para el Tercer Sector",
+    "code": "298",
+    "year": "4to Año",
+    "career": "Institucional",
+    "days": [
+      {
+        "day": "Jueves",
+        "times": [
+          "09:00 hs (Prof. Quiroga)"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Periodismo Internacional",
+    "code": "242",
+    "year": "4to Año",
+    "career": "Periodismo",
+    "days": [
+      {
+        "day": "Jueves",
+        "times": [
+          "10:00 hs (Prof. Fara)"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Taller de Análisis, Integración y Práctica IV (Periodismo)",
+    "code": "234",
+    "year": "4to Año",
+    "career": "Periodismo",
+    "days": [
+      {
+        "day": "Jueves",
+        "times": [
+          "16:00 hs (Prof. Demarchi)"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Práctica de la Investigación en Comunicación",
+    "code": "6156",
+    "year": "5to Año",
+    "career": "Común",
+    "days": [
+      {
+        "day": "Lunes",
+        "times": [
+          "16:00 hs"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Planeamiento",
+    "code": "6158",
+    "year": "5to Año",
+    "career": "Institucional",
+    "days": [
+      {
+        "day": "Martes",
+        "times": [
+          "16:00 hs (Prof. Yañez)"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Comunicación y Desarrollo",
+    "code": "6128",
+    "year": "5to Año",
+    "career": "Institucional",
+    "days": [
+      {
+        "day": "Miércoles",
+        "times": [
+          "14:00 hs (Prof. Silvina Galimberti)"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Comunicación y Cultura",
+    "code": "6157",
+    "year": "5to Año",
+    "career": "Común",
+    "days": [
+      {
+        "day": "Jueves",
+        "times": [
+          "14:00 hs (Prof. Ariadna Cantú)"
+        ]
+      }
+    ]
+  }
+]

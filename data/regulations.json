@@ -1,0 +1,55 @@
+{
+  "resolution": "Resolución Consejo Superior N° 120/2017 - UNRC",
+  "title": "Régimen de Estudiantes y de Enseñanza de Pregrado y Grado de la UNRC",
+  "categories": [
+    {
+      "name": "Estudiante Aspirante",
+      "description": "Quien ha realizado la preinscripción pero aún no ha completado los requisitos formales de ingreso."
+    },
+    {
+      "name": "Estudiante Ingresante",
+      "description": "Aquel que cumplimenta la inscripción definitiva en el primer año de la carrera."
+    },
+    {
+      "name": "Estudiante Efectivo",
+      "description": "Estudiante que cumplimenta el censo anual y la reinscripción en el año académico correspondiente."
+    }
+  ],
+  "courseConditions": [
+    {
+      "condition": "Estudiante Regular",
+      "requirements": [
+        "Asistencia mínima del 80% a las actividades clases teórico-prácticas y prácticas programadas.",
+        "Aprobación del 100% de las instancias evaluativas parciales (o sus correspondientes recuperatorios) con una nota mínima de 5 (cinco) puntos sobre 10."
+      ],
+      "validity": "La condición de regularidad en una asignatura tiene una vigencia de 3 (tres) años académicos contados a partir del turno de examen inmediato posterior a la finalización del cursado."
+    },
+    {
+      "condition": "Estudiante Promocional (Promoción Directa)",
+      "requirements": [
+        "Asistencia mínima del 80% a clases teórico-prácticas.",
+        "Aprobación del 100% de las evaluaciones parciales de primera instancia (sin ir a recuperatorio) con una nota no inferior a 7 (siete) puntos.",
+        "Aprobación de un trabajo final o integrador con calificación igual o superior a 7 (siete)."
+      ],
+      "validity": "Acredita y aprueba directamente la asignatura sin necesidad de rendir examen final."
+    },
+    {
+      "condition": "Estudiante Libre",
+      "requirements": [
+        "Aquel estudiante que habiéndose inscripto para cursar no alcanzó la condición de regular ni de promocional, o quien decide rendir en condición de libre sin haber cursado la asignatura.",
+        "Debe rendir un examen final más exhaustivo que consta de dos partes: una prueba práctica previa eliminatoria y un examen teórico-práctico posterior."
+      ],
+      "validity": "Debe estar inscripto como estudiante efectivo en el ciclo lectivo."
+    }
+  ],
+  "examsAndEvaluation": {
+    "gradingScale": "Escala de calificaciones de 0 a 10 puntos. Aprobado con nota mínima de 5 (cinco) para regularidad/final estándar y 7 (siete) para promoción.",
+    "examTurnTypes": "Turnos Generales de Examen (Febrero-Marzo, Julio-Agosto, Diciembre) y Turnos Especiales de Examen (Mayo y Septiembre/Octubre para estudiantes que adeuden pocas materias).",
+    "rights": [
+      "Conocer el programa analítico y el régimen de cursado de la asignatura al inicio del período lectivo.",
+      "Revisar las evaluaciones corregidas y recibir la devolución fundamentada del docente.",
+      "Acceder a instancias de recuperatorio para todas las evaluaciones parciales.",
+      "Justificación de inasistencias por razones de salud, maternidad, enfermedad de familiar o representación institucional."
+    ]
+  }
+}

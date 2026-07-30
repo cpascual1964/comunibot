@@ -1,0 +1,475 @@
+[
+  {
+    "name": "Altamirano, Marcos David",
+    "dni": "25.490.702",
+    "email": "altamiranomarcos@gmail.com",
+    "role": "Docente Titular / JTP",
+    "subjects": [
+      "214 - Taller de Producción y Realización Audiovisual",
+      "250 - Guion y Narrativa",
+      "255 - Producción Audiovisual",
+      "256 - Taller de Realización II",
+      "262 - Taller de Realización Documental"
+    ]
+  },
+  {
+    "name": "Antúnez, Damián H.",
+    "dni": "23.572.258",
+    "email": "antunezdam@gmail.com",
+    "role": "Docente Titular",
+    "subjects": [
+      "209 - Historia Sociopolítica Contemporánea",
+      "229 - Historia y Crítica del Pensamiento Político y Económico",
+      "293 - Comunicación y Desarrollo Social"
+    ]
+  },
+  {
+    "name": "Asaad, Elías Claudio Roberto",
+    "dni": "16.529.949",
+    "email": "casaad@hum.unrc.edu.ar",
+    "role": "Docente Titular",
+    "subjects": [
+      "203 - Fotografía I",
+      "252 - Análisis del Discurso Audiovisual",
+      "254 - Comunicación Digital Interactiva",
+      "258 - Taller de Realización III",
+      "259 - Taller de Producción Interactiva para Redes",
+      "268 - Taller de Análisis, Integración y Práctica III",
+      "269 - Taller de Análisis, Integración y Práctica IV",
+      "299 - Organizaciones y Gestión de Redes",
+      "307 - Problemática del Campo Profesional"
+    ]
+  },
+  {
+    "name": "Audrito, Gloria Denise",
+    "dni": "18.369.278",
+    "email": "deniseunrc@gmail.com",
+    "role": "Docente Titular / Colaboradora",
+    "subjects": [
+      "263 - Taller de Comunicación Publicitaria",
+      "221 - Taller de Prod. Periodística Prensa y Digital (Colaboradora)",
+      "235 - Taller de Prod. Periodística Televisiva (Colaboradora)",
+      "236 - Taller de Periodismo Multimedia (Colaboradora)"
+    ]
+  },
+  {
+    "name": "Balboa, María Marta",
+    "dni": "26.708.812",
+    "email": "mariamartabalboa@gmail.com",
+    "role": "Docente Titular",
+    "subjects": [
+      "204 - Estructuras y Dinámicas de la Sociedad Contemporánea",
+      "282 - Introducción a la Comunicación Organizacional",
+      "285 - Comunicación en las Organizaciones",
+      "286 - Comunicación, Empresa y Sistema Productivo",
+      "288 - Taller de Análisis, Integración y Práctica III (Colaboradora)"
+    ]
+  },
+  {
+    "name": "Bosco, Marcela Lis",
+    "dni": "24.443.164",
+    "email": "mbosco@hum.unrc.edu.ar",
+    "role": "Docente Titular",
+    "subjects": [
+      "205 - Lenguajes y Discursividad Social",
+      "226 - Taller de Análisis, Integración y Práctica III (Periodismo)",
+      "201 - Lengua y Comunicación (Colaboradora)",
+      "232 - Problemas y Debates en Estudios de Comunicación (Colaboradora)"
+    ]
+  },
+  {
+    "name": "Callejón, Pablo",
+    "dni": "26.305.674",
+    "email": "callejonpablo@yahoo.com.ar",
+    "role": "Docente Titular / Colaborador",
+    "subjects": [
+      "235 - Taller de Producción Periodística Televisiva",
+      "217 - Taller de Prod. y Real. Radiofónica (Colaborador)",
+      "228 - Taller de Prod. Periodística Radiofónica (Colaborador)",
+      "247 - Taller de Prod. y Real. Radiofónica (Colaborador)"
+    ]
+  },
+  {
+    "name": "Campi, Victoria",
+    "dni": "34.884.407",
+    "email": "vickycampi.vc@gmail.com",
+    "role": "Docente Colaboradora",
+    "subjects": [
+      "248 - Producción en Sonido y Musicalización (Colaboradora)",
+      "249 - Taller de Realización I (Colaboradora)"
+    ]
+  },
+  {
+    "name": "Cantú, Ariadna Laura",
+    "dni": "21.738.455",
+    "email": "acantu@hum.unrc.edu.ar",
+    "role": "Docente Titular",
+    "subjects": [
+      "225 - Economía y Política de la Comunicación",
+      "232 - Problemas y Debates en Estudios de Comunicación",
+      "6139 - Metodología de la Investigación Social I",
+      "6157 - Comunicación y Cultura"
+    ]
+  },
+  {
+    "name": "Carniglia, Edgardo Luis",
+    "dni": "12.630.697",
+    "email": "ecarniglia@hum.unrc.edu.ar",
+    "role": "Docente Titular",
+    "subjects": [
+      "280 - Taller de Análisis, Integración y Práctica I (Institucional)",
+      "301 - Comunicación y Desarrollo Urbano",
+      "303 - Comunicación Estratégica",
+      "6143 - Teoría del Desarrollo",
+      "6156 - Seminario de Grado"
+    ]
+  },
+  {
+    "name": "Casaux, Carolina",
+    "dni": "43.810.620",
+    "email": "mccasaux@hum.unrc.edu.ar",
+    "role": "Docente Colaboradora",
+    "subjects": [
+      "202 - Introducción a los Procesos Tecnológicos (Colaboradora)"
+    ]
+  },
+  {
+    "name": "Coleff, Amir",
+    "dni": "37.166.656",
+    "email": "amircoleff@gmail.com",
+    "role": "Docente Colaborador",
+    "subjects": [
+      "205 - Lenguajes y Discursividad Social (Colaborador)",
+      "224 - Dimensiones Culturales de la Comunicación (Colaborador)"
+    ]
+  },
+  {
+    "name": "Da Costa, Osvaldo José",
+    "dni": "13.955.280",
+    "email": "odacosta@hum.unrc.edu.ar",
+    "role": "Docente Titular",
+    "subjects": [
+      "201 - Lengua y Comunicación",
+      "217 - Taller de Prod. y Real. Radiofónica (Periodismo)",
+      "228 - Taller de Prod. Periodística Radiofónica",
+      "210 - Historia del Periodismo",
+      "247 - Taller de Prod. y Real. Radiofónica (Audiovisual/Institucional)"
+    ]
+  },
+  {
+    "name": "Demarchi, Paola Vanesa",
+    "dni": "30.538.215",
+    "email": "paolademarchi@gmail.com",
+    "role": "Docente Titular",
+    "subjects": [
+      "233 - Problemática del Campo Profesional (Periodismo)",
+      "234 - Taller de Análisis, Integración y Práctica IV (Periodismo)",
+      "200 - Introducción a la Teoría de la Comunicación (Colaboradora)",
+      "225 - Economía y Política de la Comunicación (Colaboradora)",
+      "6144 - Metodología de la Investigación Social II (Colaboradora)"
+    ]
+  },
+  {
+    "name": "Evaristi, Franco",
+    "dni": "27.424.916",
+    "email": "Francoevaristi@hotmail.com",
+    "role": "Docente Titular / Colaborador",
+    "subjects": [
+      "240 - Periodismo Cultural y de Espectáculos",
+      "206 - Géneros y Redacción Periodísticas (Colaborador)",
+      "207 - Taller de Análisis, Int. y Práctica I (Colaborador)",
+      "228 - Taller de Prod. Periodística Radiofónica (Colaborador)"
+    ]
+  },
+  {
+    "name": "Fara, Alejandro Bautista",
+    "dni": "21.406.993",
+    "email": "alejandrofara@yahoo.com.ar",
+    "role": "Docente Titular",
+    "subjects": [
+      "230 - Periodismo de Análisis y Opinión",
+      "242 - Periodismo Internacional",
+      "219 - Producción Periodística (Colaborador)",
+      "220 - Taller de Periodismo Informativo (Colaborador)"
+    ]
+  },
+  {
+    "name": "Galimberti, Silvina Analía",
+    "dni": "29.347.801",
+    "email": "silvinagalimberti@yahoo.com.ar",
+    "role": "Docente Titular / Colaboradora",
+    "subjects": [
+      "291 - Comunicación Comunitaria",
+      "6128 - Comunicación y Desarrollo",
+      "213 - Dimensiones Subjetivas de la Comunicación (Colaboradora)",
+      "215 - Gestión de Proyectos Comunicacionales (Colaboradora)",
+      "295 - Taller de Análisis, Integración y Práctica IV (Colaboradora)"
+    ]
+  },
+  {
+    "name": "Giusiano, Fabián Luis",
+    "dni": "30.310.600",
+    "email": "fagiusiano@gmail.com",
+    "role": "Docente Titular",
+    "subjects": [
+      "246 - Lenguaje y Realización Sonora",
+      "248 - Producción en Sonido y Musicalización",
+      "257 - Taller de Radio",
+      "247 - Taller de Prod. y Real. Radiofónica (Colaborador)",
+      "266 - Taller de Análisis, Int. y Práctica I (Colaborador)"
+    ]
+  },
+  {
+    "name": "González, Virginia",
+    "dni": "No disponible",
+    "email": "vgonzalez@hum.unrc.edu.ar",
+    "role": "Docente Titular",
+    "subjects": [
+      "281 - Inglés (Materia común de 5to año)"
+    ]
+  },
+  {
+    "name": "Grünig, Ana Karen",
+    "dni": "32.680.438",
+    "email": "karengrunig@gmail.com",
+    "role": "Docente Colaboradora",
+    "subjects": [
+      "214 - Taller de Prod. y Real. Audiovisual (Colaboradora)",
+      "216 - Taller de Prod. y Real. Televisiva (Colaboradora)",
+      "252 - Análisis del Discurso Audiovisual (Colaboradora)",
+      "269 - Taller de Análisis, Int. y Práctica IV (Colaboradora)"
+    ]
+  },
+  {
+    "name": "Hirch, Lucas",
+    "dni": "30.771.265",
+    "email": "lucashirch@gmail.com",
+    "role": "Docente Colaborador",
+    "subjects": [
+      "209 - Historia Sociopolítica Contemporánea (Colaborador)",
+      "223 - Análisis del Discurso (Colaborador)",
+      "229 - Historia y Crítica del Pensamiento Político y Económico (Colaborador)",
+      "6138 - Ética, Comunicación y Derecho (Colaborador)"
+    ]
+  },
+  {
+    "name": "Hurtado, Agustín",
+    "dni": "33.359.705",
+    "email": "agustinhurtado88@gmail.com",
+    "role": "Docente Titular",
+    "subjects": [
+      "206 - Géneros y Redacción Periodísticas",
+      "207 - Taller de Análisis, Int. y Práctica I (Periodismo)",
+      "221 - Taller de Prod. Periodística Prensa y Digital",
+      "236 - Taller de Periodismo Multimedia",
+      "244 - Periodismo Deportivo"
+    ]
+  },
+  {
+    "name": "Kenbel, Claudia Alejandra",
+    "dni": "28.813.597",
+    "email": "claudiakenbel@yahoo.com.ar",
+    "role": "Docente Titular",
+    "subjects": [
+      "287 - Comunicación Pública"
+    ]
+  },
+  {
+    "name": "Leiggener, Carlos",
+    "dni": "31.840.525",
+    "email": "carlosleiggener@hum.unrc.edu.ar",
+    "role": "Docente Titular / Colaborador",
+    "subjects": [
+      "239 - Periodismo Económico",
+      "227 - Periodismo de Investigación (Colaborador)",
+      "230 - Periodismo de Análisis y Opinión (Colaborador)"
+    ]
+  },
+  {
+    "name": "Milani, María Teresa",
+    "dni": "24.521.796",
+    "email": "mmilani@hum.unrc.edu.ar",
+    "role": "Docente Titular",
+    "subjects": [
+      "224 - Dimensiones Culturales de la Comunicación",
+      "266 - Taller de Análisis, Int. y Práctica I (Audiovisual)",
+      "6139 - Metodología de la Investigación Social I (Colaboradora)"
+    ]
+  },
+  {
+    "name": "Molina, Susana Beatriz",
+    "dni": "21.864.956",
+    "email": "susanabeatrizmolina@gmail.com",
+    "role": "Docente Titular",
+    "subjects": [
+      "210 - Historia del Periodismo",
+      "243 - Periodismo Institucional",
+      "6138 - Ética, Comunicación y Derecho",
+      "226 - Taller de Análisis, Int. y Práctica III (Colaboradora)",
+      "231 - Diseño Editorial (Colaboradora)"
+    ]
+  },
+  {
+    "name": "Monteiro, Ramón",
+    "dni": "14.624.584",
+    "email": "rmonteiro@hum.unrc.edu.ar",
+    "role": "Docente Titular",
+    "subjects": [
+      "212 - Dimensiones Sociales de la Comunicación",
+      "283 - Taller de Análisis, Int. y Práctica II (Institucional)",
+      "284 - Sociología de las Organizaciones",
+      "297 - Comunicación Política"
+    ]
+  },
+  {
+    "name": "Pascual, Carlos",
+    "dni": "16.991.690",
+    "email": "cpascual@hum.unrc.edu.ar",
+    "role": "Docente Titular",
+    "subjects": [
+      "202 - Introducción a los Procesos Tecnológicos",
+      "231 - Diseño Editorial",
+      "251 - Tecnología Digital",
+      "296 - Producción Comunicacional para la Intervención",
+      "6159 - Taller de Diseño Gráfico",
+      "258 - Taller de Realización III (Colaborador)"
+    ]
+  },
+  {
+    "name": "Quiroga, César Rafael",
+    "dni": "18.432.589",
+    "email": "cquiroga@hum.unrc.edu.ar",
+    "role": "Docente Titular",
+    "subjects": [
+      "213 - Dimensiones Subjetivas de la Comunicación",
+      "289 - Análisis Institucional",
+      "298 - Comunicación en el Tercer Sector",
+      "291 - Comunicación Comunitaria (Colaborador)"
+    ]
+  },
+  {
+    "name": "Rojo, Guillermo",
+    "dni": "16.046.180",
+    "email": "grojo@exa.unrc.edu.ar",
+    "role": "Docente Colaborador",
+    "subjects": [
+      "237 - Opinión Pública (Colaborador)"
+    ]
+  },
+  {
+    "name": "Rosa, Claudio Ariel",
+    "dni": "23.266.298",
+    "email": "elclaurosa@gmail.com",
+    "role": "Docente Titular",
+    "subjects": [
+      "216 - Taller de Prod. y Real. Televisiva",
+      "247 - Taller de Prod. y Real. Radiofónica",
+      "253 - Producción Televisiva",
+      "255 - Producción Audiovisual",
+      "267 - Taller de Análisis, Int. y Práctica II (Audiovisual)",
+      "250 - Guion y Narrativa (Colaborador)"
+    ]
+  },
+  {
+    "name": "Rusconi, Carlos Alberto",
+    "dni": "20.589.215",
+    "email": "crusconi@hum.unrc.edu.ar",
+    "role": "Docente Titular",
+    "subjects": [
+      "200 - Introducción a la Teoría de la Comunicación",
+      "223 - Análisis del Discurso",
+      "237 - Opinión Pública",
+      "260 - Taller de Imagen Publicitaria",
+      "6144 - Metodología de la Investigación Social II",
+      "207 - Taller de Análisis, Int. y Práctica I (Colaborador)",
+      "234 - Taller de Análisis, Int. y Práctica IV (Colaborador)"
+    ]
+  },
+  {
+    "name": "Savino, Ana Carolina",
+    "dni": "24.333.261",
+    "email": "anacarolinasavino@gmail.com",
+    "role": "Docente Colaboradora",
+    "subjects": [
+      "203 - Fotografía I (Colaboradora)",
+      "208 - Fotografía II (Colaboradora)",
+      "252 - Análisis del Discurso Audiovisual (Colaboradora)"
+    ]
+  },
+  {
+    "name": "Schiavo, Carina",
+    "dni": "42.695.280",
+    "email": "cschiavo@hum.unrc.edu.ar",
+    "role": "Docente Colaboradora",
+    "subjects": [
+      "202 - Introducción a los Procesos Tecnológicos (Colaboradora)",
+      "222 - Comunicación Visual (Colaboradora)",
+      "251 - Tecnología Digital (Colaboradora)"
+    ]
+  },
+  {
+    "name": "Spinazzola, María Marta",
+    "dni": "27.548.081",
+    "email": "mspinazzola@hum.unrc.edu.ar",
+    "role": "Docente Titular",
+    "subjects": [
+      "208 - Fotografía II",
+      "222 - Comunicación Visual",
+      "249 - Taller de Realización I",
+      "203 - Fotografía I (Colaboradora)"
+    ]
+  },
+  {
+    "name": "Steigerwald, Alejandra",
+    "dni": "17.576.832",
+    "email": "asteigerwald@hum.unrc.edu.ar",
+    "role": "Docente Colaboradora",
+    "subjects": [
+      "201 - Lengua y Comunicación (Colaboradora)",
+      "212 - Dimensiones Sociales de la Comunicación (Colaboradora)",
+      "221 - Taller de Prod. Periodística Prensa y Digital (Colaboradora)",
+      "283 - Taller de Análisis, Int. y Práctica II (Colaboradora)",
+      "284 - Sociología de las Organizaciones (Colaboradora)"
+    ]
+  },
+  {
+    "name": "Thüer, Sebastian Luis",
+    "dni": "25.698.659",
+    "email": "sthuer@hum.unrc.edu.ar",
+    "role": "Docente Colaborador",
+    "subjects": [
+      "251 - Tecnología Digital (Colaborador)",
+      "254 - Comunicación Digital Interactiva (Colaborador)",
+      "259 - Taller de Prod. Interactiva para Redes (Colaborador)"
+    ]
+  },
+  {
+    "name": "Vaca Narvaja, Hernán",
+    "dni": "20.380.223",
+    "email": "hernanvacanarvaja@gmail.com",
+    "role": "Docente Titular",
+    "subjects": [
+      "218 - Taller de Análisis, Int. y Práctica II (Periodismo)",
+      "219 - Producción Periodística",
+      "220 - Taller de Periodismo Informativo",
+      "227 - Periodismo de Investigación",
+      "238 - Periodismo Político"
+    ]
+  },
+  {
+    "name": "Yañez, Paulina Celia",
+    "dni": "31.104.378",
+    "email": "paulinacyanez@gmail.com",
+    "role": "Docente Titular",
+    "subjects": [
+      "215 - Gestión de Proyectos Comunicacionales",
+      "288 - Taller de Análisis, Int. y Práctica III",
+      "290 - Planeamiento de la Comunicación",
+      "292 - Métodos y Herr. del Trabajo en Com. Inst.",
+      "294 - Problemática del Campo Profesional (Institucional)",
+      "295 - Taller de Análisis, Int. y Práctica IV",
+      "6153 - Comunicación y Marketing",
+      "6158 - Planeamiento"
+    ]
+  }
+]

@@ -1,0 +1,1175 @@
+{
+  "careers": [
+    {
+      "code": "58",
+      "name": "Licenciatura en Diseño, Producción y Realización Audiovisual",
+      "plan": "Plan 2021"
+    },
+    {
+      "code": "57",
+      "name": "Licenciatura en Periodismo",
+      "plan": "Plan 2021"
+    },
+    {
+      "code": "59",
+      "name": "Licenciatura en Comunicación Institucional y Desarrollo",
+      "plan": "Plan 2021"
+    }
+  ],
+  "rules": {
+    "regularCondition": "Condición [R] (Regularizada): Habilita a CURSAR la asignatura correlativa superior. Requiere 80% de asistencia y parciales aprobados.",
+    "approvedCondition": "Condición [A] (Aprobada): Habilita a RENDIR el examen final de la asignatura correlativa. Se obtiene por examen final o promoción.",
+    "finalThesisRequirement": "Trabajo Final de Licenciatura: Requiere la aprobación [A] de todas las materias de 1.º a 4.º año."
+  },
+  "subjects": [
+    {
+      "code": "202",
+      "name": "Introducción a los Procesos Tecnológicos",
+      "term": "1er Cuatrimestre",
+      "year": "1er Año",
+      "careerCode": "58",
+      "core": true,
+      "prereqCursar": [],
+      "prereqRendir": [],
+      "teachers": [
+        "Pascual, Carlos",
+        "Schiavo, Carina",
+        "Casaux, Carolina"
+      ]
+    },
+    {
+      "code": "203",
+      "name": "Fotografía I",
+      "term": "1er Cuatrimestre",
+      "year": "1er Año",
+      "careerCode": "58",
+      "core": true,
+      "prereqCursar": [],
+      "prereqRendir": [],
+      "teachers": [
+        "Asaad, Elías Claudio Roberto",
+        "Spinazzola, María Marta",
+        "Savino, Ana Carolina",
+        "Petenatti, Camila"
+      ]
+    },
+    {
+      "code": "204",
+      "name": "Estructuras y Dinámicas de la Soc. Contemp.",
+      "term": "1er Cuatrimestre",
+      "year": "1er Año",
+      "careerCode": "58",
+      "core": true,
+      "prereqCursar": [],
+      "prereqRendir": [],
+      "teachers": [
+        "Balboa, María Marta"
+      ]
+    },
+    {
+      "code": "246",
+      "name": "Lenguaje y Realización Sonora",
+      "term": "1er Cuatrimestre",
+      "year": "1er Año",
+      "careerCode": "58",
+      "core": true,
+      "prereqCursar": [],
+      "prereqRendir": [],
+      "teachers": [
+        "Giusiano, Fabián Luis"
+      ]
+    },
+    {
+      "code": "205",
+      "name": "Lenguajes y Discursividad Social",
+      "term": "2do Cuatrimestre",
+      "year": "1er Año",
+      "careerCode": "58",
+      "core": true,
+      "prereqCursar": [],
+      "prereqRendir": [],
+      "teachers": [
+        "Bosco, Marcela Lis",
+        "Coleff, Amir"
+      ]
+    },
+    {
+      "code": "206",
+      "name": "Géneros y Redacción Periodísticas",
+      "term": "2do Cuatrimestre",
+      "year": "1er Año",
+      "careerCode": "58",
+      "core": true,
+      "prereqCursar": [
+        "203 [R]"
+      ],
+      "prereqRendir": [
+        "203 [A]"
+      ],
+      "teachers": [
+        "Hurtado, Agustín",
+        "Evaristi, Franco"
+      ]
+    },
+    {
+      "code": "208",
+      "name": "Fotografía II",
+      "term": "2do Cuatrimestre",
+      "year": "1er Año",
+      "careerCode": "58",
+      "core": true,
+      "prereqCursar": [
+        "203 [R]"
+      ],
+      "prereqRendir": [
+        "203 [A]"
+      ],
+      "teachers": [
+        "Spinazzola, María Marta",
+        "Savino, Ana Carolina",
+        "Petenatti, Camila"
+      ]
+    },
+    {
+      "code": "222",
+      "name": "Comunicación Visual",
+      "term": "2do Cuatrimestre",
+      "year": "1er Año",
+      "careerCode": "58",
+      "core": true,
+      "prereqCursar": [
+        "200 [R]"
+      ],
+      "prereqRendir": [
+        "200 [A]"
+      ],
+      "teachers": [
+        "Spinazzola, María Marta",
+        "Schiavo, Carina"
+      ]
+    },
+    {
+      "code": "200",
+      "name": "Introducción a la Teoría de la Comunicación",
+      "term": "Anual",
+      "year": "1er Año",
+      "careerCode": "58",
+      "core": true,
+      "prereqCursar": [],
+      "prereqRendir": [],
+      "teachers": [
+        "Rusconi, Carlos Alberto",
+        "Demarchi, Paola Vanesa"
+      ]
+    },
+    {
+      "code": "201",
+      "name": "Lengua y Comunicación",
+      "term": "Anual",
+      "year": "1er Año",
+      "careerCode": "58",
+      "core": true,
+      "prereqCursar": [],
+      "prereqRendir": [],
+      "teachers": [
+        "Da Costa, Osvaldo José",
+        "Bosco, Marcela Lis",
+        "Steigerwald, Alejandra"
+      ]
+    },
+    {
+      "code": "266",
+      "name": "Taller de Análisis, Int. y Práctica I",
+      "term": "Anual",
+      "year": "1er Año",
+      "careerCode": "58",
+      "core": true,
+      "prereqCursar": [
+        "203 [R]"
+      ],
+      "prereqRendir": [
+        "203 [A]"
+      ],
+      "teachers": [
+        "Milani, María Teresa",
+        "Giusiano, Fabián Luis"
+      ]
+    },
+    {
+      "code": "247",
+      "name": "Taller de Prod. y Real. Radiofónica",
+      "term": "1er Cuatrimestre",
+      "year": "2do Año",
+      "careerCode": "58",
+      "core": true,
+      "prereqCursar": [],
+      "prereqRendir": [],
+      "teachers": [
+        "Da Costa, Osvaldo José",
+        "Giusiano, Fabián Luis",
+        "Callejón, Pablo"
+      ]
+    },
+    {
+      "code": "248",
+      "name": "Producción en Sonido y Musicalización",
+      "term": "1er Cuatrimestre",
+      "year": "2do Año",
+      "careerCode": "58",
+      "core": true,
+      "prereqCursar": [
+        "246 [R]"
+      ],
+      "prereqRendir": [
+        "246 [A]"
+      ],
+      "teachers": [
+        "Giusiano, Fabián Luis",
+        "Campi, Victoria"
+      ]
+    },
+    {
+      "code": "249",
+      "name": "Taller de Realización I",
+      "term": "2do Cuatrimestre",
+      "year": "2do Año",
+      "careerCode": "58",
+      "core": true,
+      "prereqCursar": [
+        "202 [R]",
+        "222 [R]"
+      ],
+      "prereqRendir": [
+        "202 [A]",
+        "222 [A]"
+      ],
+      "teachers": [
+        "Spinazzola, María Marta",
+        "Campi, Victoria"
+      ]
+    },
+    {
+      "code": "250",
+      "name": "Guion y Narrativa",
+      "term": "2do Cuatrimestre",
+      "year": "2do Año",
+      "careerCode": "58",
+      "core": true,
+      "prereqCursar": [
+        "201 [R]",
+        "205 [R]"
+      ],
+      "prereqRendir": [
+        "201 [A]",
+        "205 [A]"
+      ],
+      "teachers": [
+        "Altamirano, Marcos David",
+        "Rosa, Claudio Ariel",
+        "Ceppa, Patricia"
+      ]
+    },
+    {
+      "code": "251",
+      "name": "Tecnología Digital",
+      "term": "2do Cuatrimestre",
+      "year": "2do Año",
+      "careerCode": "58",
+      "core": true,
+      "prereqCursar": [
+        "202 [R]"
+      ],
+      "prereqRendir": [
+        "202 [A]"
+      ],
+      "teachers": [
+        "Pascual, Carlos",
+        "Thüer, Sebastian Luis",
+        "Schiavo, Carina"
+      ]
+    },
+    {
+      "code": "252",
+      "name": "Análisis del Discurso Audiovisual",
+      "term": "1er Cuatrimestre",
+      "year": "3er Año",
+      "careerCode": "58",
+      "core": true,
+      "prereqCursar": [
+        "205 [R]",
+        "214 [R]"
+      ],
+      "prereqRendir": [
+        "205 [A]",
+        "214 [A]"
+      ],
+      "teachers": [
+        "Asaad, Elías Claudio Roberto",
+        "Grünig, Ana Karen",
+        "Savino, Ana Carolina"
+      ]
+    },
+    {
+      "code": "254",
+      "name": "Comunicación Digital Interactiva",
+      "term": "1er Cuatrimestre",
+      "year": "3er Año",
+      "careerCode": "58",
+      "core": true,
+      "prereqCursar": [
+        "251 [R]"
+      ],
+      "prereqRendir": [
+        "251 [A]"
+      ],
+      "teachers": [
+        "Asaad, Elías Claudio Roberto",
+        "Thüer, Sebastian Luis"
+      ]
+    },
+    {
+      "code": "255",
+      "name": "Producción Audiovisual",
+      "term": "1er Cuatrimestre",
+      "year": "3er Año",
+      "careerCode": "58",
+      "core": true,
+      "prereqCursar": [
+        "214 [R]",
+        "250 [R]"
+      ],
+      "prereqRendir": [
+        "250 [A]"
+      ],
+      "teachers": [
+        "Rosa, Claudio Ariel",
+        "Altamirano, Marcos David"
+      ]
+    },
+    {
+      "code": "256",
+      "name": "Taller de Realización II",
+      "term": "1er Cuatrimestre",
+      "year": "3er Año",
+      "careerCode": "58",
+      "core": true,
+      "prereqCursar": [
+        "249 [R]"
+      ],
+      "prereqRendir": [
+        "249 [A]"
+      ],
+      "teachers": [
+        "Altamirano, Marcos David"
+      ]
+    },
+    {
+      "code": "253",
+      "name": "Producción Televisiva",
+      "term": "2do Cuatrimestre",
+      "year": "3er Año",
+      "careerCode": "58",
+      "core": true,
+      "prereqCursar": [
+        "216 [R]",
+        "250 [R]"
+      ],
+      "prereqRendir": [
+        "216 [A]",
+        "250 [A]"
+      ],
+      "teachers": [
+        "Rosa, Claudio Ariel",
+        "Altamirano, Marcos David"
+      ]
+    },
+    {
+      "code": "257",
+      "name": "Taller de Radio",
+      "term": "1er Cuatrimestre",
+      "year": "4to Año",
+      "careerCode": "58",
+      "core": true,
+      "prereqCursar": [
+        "247 [R]"
+      ],
+      "prereqRendir": [
+        "247 [A]"
+      ],
+      "teachers": [
+        "Giusiano, Fabián Luis"
+      ]
+    },
+    {
+      "code": "258",
+      "name": "Taller de Realización III",
+      "term": "2do Cuatrimestre",
+      "year": "4to Año",
+      "careerCode": "58",
+      "core": true,
+      "prereqCursar": [
+        "256 [R]"
+      ],
+      "prereqRendir": [
+        "256 [A]"
+      ],
+      "teachers": [
+        "Asaad, Elías Claudio Roberto",
+        "Pascual, Carlos",
+        "Petenatti, Camila"
+      ]
+    },
+    {
+      "code": "259",
+      "name": "Taller de Prod. Interactiva para Redes",
+      "term": "2do Cuatrimestre",
+      "year": "4to Año",
+      "careerCode": "58",
+      "core": true,
+      "prereqCursar": [
+        "254 [R]"
+      ],
+      "prereqRendir": [
+        "254 [A]"
+      ],
+      "teachers": [
+        "Asaad, Elías Claudio Roberto",
+        "Thüer, Sebastian Luis"
+      ]
+    },
+    {
+      "code": "265",
+      "name": "Trabajo Final de Licenciatura (Audiovisual)",
+      "term": "1er Cuatrimestre",
+      "year": "5to Año",
+      "careerCode": "58",
+      "core": true,
+      "prereqCursar": [
+        "232 [R]",
+        "269 [R]",
+        "6144 [R]"
+      ],
+      "prereqRendir": [
+        "Plan 1 a 4 completo [A]"
+      ],
+      "teachers": [
+        "Equipo de Cátedra TF Audiovisual"
+      ]
+    },
+    {
+      "code": "209",
+      "name": "Historia Sociopolítica Contemporánea",
+      "term": "1er Cuatrimestre",
+      "year": "1er Año",
+      "careerCode": "57",
+      "core": true,
+      "prereqCursar": [],
+      "prereqRendir": [],
+      "teachers": [
+        "Antúnez, Damián H.",
+        "Hirch, Lucas"
+      ]
+    },
+    {
+      "code": "210",
+      "name": "Historia del Periodismo",
+      "term": "2do Cuatrimestre",
+      "year": "1er Año",
+      "careerCode": "57",
+      "core": true,
+      "prereqCursar": [],
+      "prereqRendir": [],
+      "teachers": [
+        "Da Costa, Osvaldo José",
+        "Hurtado, Agustín"
+      ]
+    },
+    {
+      "code": "207",
+      "name": "Taller de Análisis, Int. y Práctica I (Periodismo)",
+      "term": "Anual",
+      "year": "1er Año",
+      "careerCode": "57",
+      "core": true,
+      "prereqCursar": [],
+      "prereqRendir": [],
+      "teachers": [
+        "Hurtado, Agustín",
+        "Evaristi, Franco",
+        "Rusconi, Carlos Alberto",
+        "Demarchi, Paola Vanesa"
+      ]
+    },
+    {
+      "code": "217",
+      "name": "Taller de Prod. y Real. Radiofónica (Periodismo)",
+      "term": "1er Cuatrimestre",
+      "year": "2do Año",
+      "careerCode": "57",
+      "core": true,
+      "prereqCursar": [],
+      "prereqRendir": [
+        "210 [A]"
+      ],
+      "teachers": [
+        "Da Costa, Osvaldo José",
+        "Giusiano, Fabián Luis",
+        "Callejón, Pablo"
+      ]
+    },
+    {
+      "code": "219",
+      "name": "Producción Periodística",
+      "term": "1er Cuatrimestre",
+      "year": "2do Año",
+      "careerCode": "57",
+      "core": true,
+      "prereqCursar": [
+        "210 [R]"
+      ],
+      "prereqRendir": [],
+      "teachers": [
+        "Vaca Narvaja, Hernán",
+        "Fara, Alejandro Bautista"
+      ]
+    },
+    {
+      "code": "220",
+      "name": "Taller de Periodismo Informativo",
+      "term": "1er Cuatrimestre",
+      "year": "2do Año",
+      "careerCode": "57",
+      "core": true,
+      "prereqCursar": [
+        "206 [R]"
+      ],
+      "prereqRendir": [
+        "206 [A]"
+      ],
+      "teachers": [
+        "Vaca Narvaja, Hernán",
+        "Fara, Alejandro Bautista"
+      ]
+    },
+    {
+      "code": "221",
+      "name": "Taller de Prod. Periodística Prensa y Digital",
+      "term": "2do Cuatrimestre",
+      "year": "2do Año",
+      "careerCode": "57",
+      "core": true,
+      "prereqCursar": [
+        "206 [R]"
+      ],
+      "prereqRendir": [
+        "206 [A]"
+      ],
+      "teachers": [
+        "Hurtado, Agustín",
+        "Audrito, Gloria Denise",
+        "Steigerwald, Alejandra"
+      ]
+    },
+    {
+      "code": "218",
+      "name": "Taller de Análisis, Int. y Práctica II (Periodismo)",
+      "term": "Anual",
+      "year": "2do Año",
+      "careerCode": "57",
+      "core": true,
+      "prereqCursar": [
+        "207 [R]"
+      ],
+      "prereqRendir": [
+        "207 [A]"
+      ],
+      "teachers": [
+        "Vaca Narvaja, Hernán"
+      ]
+    },
+    {
+      "code": "223",
+      "name": "Análisis del Discurso",
+      "term": "1er Cuatrimestre",
+      "year": "3er Año",
+      "careerCode": "57",
+      "core": true,
+      "prereqCursar": [
+        "205 [R]",
+        "201 [R]"
+      ],
+      "prereqRendir": [
+        "205 [A]"
+      ],
+      "teachers": [
+        "Rusconi, Carlos Alberto",
+        "Hirch, Lucas"
+      ]
+    },
+    {
+      "code": "227",
+      "name": "Periodismo de Investigación",
+      "term": "1er Cuatrimestre",
+      "year": "3er Año",
+      "careerCode": "57",
+      "core": true,
+      "prereqCursar": [
+        "219 [R]"
+      ],
+      "prereqRendir": [
+        "219 [A]"
+      ],
+      "teachers": [
+        "Vaca Narvaja, Hernán",
+        "Leiggener, Carlos"
+      ]
+    },
+    {
+      "code": "228",
+      "name": "Taller de Prod. Periodística Radiofónica",
+      "term": "1er Cuatrimestre",
+      "year": "3er Año",
+      "careerCode": "57",
+      "core": true,
+      "prereqCursar": [
+        "217 [R]"
+      ],
+      "prereqRendir": [
+        "217 [A]"
+      ],
+      "teachers": [
+        "Da Costa, Osvaldo José",
+        "Evaristi, Franco",
+        "Callejón, Pablo"
+      ]
+    },
+    {
+      "code": "229",
+      "name": "Hist. y Crítica del Pensamiento Pol. y Econ.",
+      "term": "1er Cuatrimestre",
+      "year": "3er Año",
+      "careerCode": "57",
+      "core": true,
+      "prereqCursar": [
+        "209 [R]"
+      ],
+      "prereqRendir": [
+        "209 [A]"
+      ],
+      "teachers": [
+        "Antúnez, Damián H.",
+        "Hirch, Lucas"
+      ]
+    },
+    {
+      "code": "230",
+      "name": "Periodismo de Análisis y Opinión",
+      "term": "2do Cuatrimestre",
+      "year": "3er Año",
+      "careerCode": "57",
+      "core": true,
+      "prereqCursar": [
+        "220 [R]"
+      ],
+      "prereqRendir": [
+        "220 [A]"
+      ],
+      "teachers": [
+        "Fara, Alejandro Bautista",
+        "Leiggener, Carlos"
+      ]
+    },
+    {
+      "code": "231",
+      "name": "Diseño Editorial",
+      "term": "2do Cuatrimestre",
+      "year": "3er Año",
+      "careerCode": "57",
+      "core": true,
+      "prereqCursar": [
+        "222 [R]"
+      ],
+      "prereqRendir": [
+        "222 [A]"
+      ],
+      "teachers": [
+        "Pascual, Carlos",
+        "Molina, Susana Beatriz"
+      ]
+    },
+    {
+      "code": "226",
+      "name": "Taller de Análisis, Int. y Práctica III (Periodismo)",
+      "term": "Anual",
+      "year": "3er Año",
+      "careerCode": "57",
+      "core": true,
+      "prereqCursar": [
+        "218 [R]"
+      ],
+      "prereqRendir": [
+        "218 [A]"
+      ],
+      "teachers": [
+        "Bosco, Marcela Lis",
+        "Molina, Susana Beatriz"
+      ]
+    },
+    {
+      "code": "235",
+      "name": "Taller de Prod. Periodística Televisiva",
+      "term": "1er Cuatrimestre",
+      "year": "4to Año",
+      "careerCode": "57",
+      "core": true,
+      "prereqCursar": [
+        "216 [R]"
+      ],
+      "prereqRendir": [
+        "216 [A]"
+      ],
+      "teachers": [
+        "Callejón, Pablo",
+        "Audrito, Gloria Denise"
+      ]
+    },
+    {
+      "code": "237",
+      "name": "Opinión Pública",
+      "term": "1er Cuatrimestre",
+      "year": "4to Año",
+      "careerCode": "57",
+      "core": true,
+      "prereqCursar": [
+        "212 [R]"
+      ],
+      "prereqRendir": [
+        "212 [A]"
+      ],
+      "teachers": [
+        "Rusconi, Carlos Alberto",
+        "Rojo, Guillermo"
+      ]
+    },
+    {
+      "code": "233",
+      "name": "Problemática del Campo Profesional (Periodismo)",
+      "term": "2do Cuatrimestre",
+      "year": "4to Año",
+      "careerCode": "57",
+      "core": true,
+      "prereqCursar": [],
+      "prereqRendir": [],
+      "teachers": [
+        "Demarchi, Paola Vanesa"
+      ]
+    },
+    {
+      "code": "236",
+      "name": "Taller de Periodismo Multimedia",
+      "term": "2do Cuatrimestre",
+      "year": "4to Año",
+      "careerCode": "57",
+      "core": true,
+      "prereqCursar": [
+        "221 [R]"
+      ],
+      "prereqRendir": [
+        "221 [A]"
+      ],
+      "teachers": [
+        "Hurtado, Agustín",
+        "Audrito, Gloria Denise"
+      ]
+    },
+    {
+      "code": "234",
+      "name": "Taller de Análisis, Int. y Práctica IV (Periodismo)",
+      "term": "Anual",
+      "year": "4to Año",
+      "careerCode": "57",
+      "core": true,
+      "prereqCursar": [
+        "226 [R]",
+        "6139 [R]"
+      ],
+      "prereqRendir": [
+        "226 [A]",
+        "6139 [A]"
+      ],
+      "teachers": [
+        "Demarchi, Paola Vanesa",
+        "Rusconi, Carlos Alberto"
+      ]
+    },
+    {
+      "code": "245",
+      "name": "Trabajo Final de Licenciatura (Periodismo)",
+      "term": "1er Cuatrimestre",
+      "year": "5to Año",
+      "careerCode": "57",
+      "core": true,
+      "prereqCursar": [
+        "232 [R]",
+        "234 [R]",
+        "6144 [R]"
+      ],
+      "prereqRendir": [
+        "Plan 1 a 4 completo [A]"
+      ],
+      "teachers": [
+        "Equipo de Cátedra TF Periodismo"
+      ]
+    },
+    {
+      "code": "282",
+      "name": "Introducción a la Comunicación Organizacional",
+      "term": "1er Cuatrimestre",
+      "year": "1er Año",
+      "careerCode": "59",
+      "core": true,
+      "prereqCursar": [],
+      "prereqRendir": [],
+      "teachers": [
+        "Balboa, María Marta"
+      ]
+    },
+    {
+      "code": "6143",
+      "name": "Teoría del Desarrollo",
+      "term": "2do Cuatrimestre",
+      "year": "1er Año",
+      "careerCode": "59",
+      "core": true,
+      "prereqCursar": [],
+      "prereqRendir": [],
+      "teachers": [
+        "Carniglia, Edgardo Luis",
+        "Pugliese Solivellas, Verónica"
+      ]
+    },
+    {
+      "code": "280",
+      "name": "Taller de Análisis, Int. y Práctica I (Institucional)",
+      "term": "Anual",
+      "year": "1er Año",
+      "careerCode": "59",
+      "core": true,
+      "prereqCursar": [],
+      "prereqRendir": [],
+      "teachers": [
+        "Carniglia, Edgardo Luis"
+      ]
+    },
+    {
+      "code": "284",
+      "name": "Sociología de las Organizaciones",
+      "term": "1er Cuatrimestre",
+      "year": "2do Año",
+      "careerCode": "59",
+      "core": true,
+      "prereqCursar": [],
+      "prereqRendir": [
+        "204 [A]"
+      ],
+      "teachers": [
+        "Monteiro, Ramón",
+        "Steigerwald, Alejandra"
+      ]
+    },
+    {
+      "code": "285",
+      "name": "Comunicación en las Organizaciones",
+      "term": "2do Cuatrimestre",
+      "year": "2do Año",
+      "careerCode": "59",
+      "core": true,
+      "prereqCursar": [],
+      "prereqRendir": [
+        "282 [A]"
+      ],
+      "teachers": [
+        "Balboa, María Marta"
+      ]
+    },
+    {
+      "code": "286",
+      "name": "Comunicación, Empresa y Sist. Productivo",
+      "term": "2do Cuatrimestre",
+      "year": "2do Año",
+      "careerCode": "59",
+      "core": true,
+      "prereqCursar": [],
+      "prereqRendir": [
+        "282 [A]"
+      ],
+      "teachers": [
+        "Balboa, María Marta",
+        "Orlando, Julieta",
+        "Ficco Mesas, María Elisa"
+      ]
+    },
+    {
+      "code": "283",
+      "name": "Taller de Análisis, Int. y Práctica II (Institucional)",
+      "term": "Anual",
+      "year": "2do Año",
+      "careerCode": "59",
+      "core": true,
+      "prereqCursar": [],
+      "prereqRendir": [
+        "280 [A]"
+      ],
+      "teachers": [
+        "Monteiro, Ramón",
+        "Steigerwald, Alejandra"
+      ]
+    },
+    {
+      "code": "287",
+      "name": "Comunicación Pública",
+      "term": "1er Cuatrimestre",
+      "year": "3er Año",
+      "careerCode": "59",
+      "core": true,
+      "prereqCursar": [],
+      "prereqRendir": [
+        "282 [A]"
+      ],
+      "teachers": [
+        "Kenbel, Claudia Alejandra"
+      ]
+    },
+    {
+      "code": "290",
+      "name": "Planeamiento de la Comunicación",
+      "term": "1er Cuatrimestre",
+      "year": "3er Año",
+      "careerCode": "59",
+      "core": true,
+      "prereqCursar": [],
+      "prereqRendir": [
+        "215 [A]",
+        "6143 [A]"
+      ],
+      "teachers": [
+        "Yañez, Paulina Celia",
+        "Pugliese Solivellas, Verónica"
+      ]
+    },
+    {
+      "code": "289",
+      "name": "Análisis Institucional",
+      "term": "2do Cuatrimestre",
+      "year": "3er Año",
+      "careerCode": "59",
+      "core": true,
+      "prereqCursar": [],
+      "prereqRendir": [
+        "282 [A]"
+      ],
+      "teachers": [
+        "Quiroga, César Rafael"
+      ]
+    },
+    {
+      "code": "291",
+      "name": "Comunicación Comunitaria",
+      "term": "2do Cuatrimestre",
+      "year": "3er Año",
+      "careerCode": "59",
+      "core": true,
+      "prereqCursar": [],
+      "prereqRendir": [
+        "212 [A]",
+        "282 [A]"
+      ],
+      "teachers": [
+        "Galimberti, Silvina Analía",
+        "Quiroga, César Rafael"
+      ]
+    },
+    {
+      "code": "292",
+      "name": "Métodos y Herr. del Trabajo en Com. Inst.",
+      "term": "2do Cuatrimestre",
+      "year": "3er Año",
+      "careerCode": "59",
+      "core": true,
+      "prereqCursar": [],
+      "prereqRendir": [
+        "282 [A]"
+      ],
+      "teachers": [
+        "Yañez, Paulina Celia"
+      ]
+    },
+    {
+      "code": "293",
+      "name": "Comunicación y Desarrollo Social",
+      "term": "2do Cuatrimestre",
+      "year": "3er Año",
+      "careerCode": "59",
+      "core": true,
+      "prereqCursar": [],
+      "prereqRendir": [
+        "6143 [A]"
+      ],
+      "teachers": [
+        "Antúnez, Damián H."
+      ]
+    },
+    {
+      "code": "288",
+      "name": "Taller de Análisis, Int. y Práctica III (Institucional)",
+      "term": "Anual",
+      "year": "3er Año",
+      "careerCode": "59",
+      "core": true,
+      "prereqCursar": [],
+      "prereqRendir": [
+        "283 [A]"
+      ],
+      "teachers": [
+        "Yañez, Paulina Celia",
+        "Balboa, María Marta"
+      ]
+    },
+    {
+      "code": "297",
+      "name": "Comunicación Política",
+      "term": "1er Cuatrimestre",
+      "year": "4to Año",
+      "careerCode": "59",
+      "core": true,
+      "prereqCursar": [],
+      "prereqRendir": [
+        "225 [A]"
+      ],
+      "teachers": [
+        "Monteiro, Ramón"
+      ]
+    },
+    {
+      "code": "6153",
+      "name": "Comunicación y Marketing",
+      "term": "1er Cuatrimestre",
+      "year": "4to Año",
+      "careerCode": "59",
+      "core": true,
+      "prereqCursar": [],
+      "prereqRendir": [
+        "212 [A]",
+        "6139 [A]"
+      ],
+      "teachers": [
+        "Yañez, Paulina Celia"
+      ]
+    },
+    {
+      "code": "294",
+      "name": "Problemática del Campo Profesional (Institucional)",
+      "term": "2do Cuatrimestre",
+      "year": "4to Año",
+      "careerCode": "59",
+      "core": true,
+      "prereqCursar": [],
+      "prereqRendir": [
+        "215 [A]"
+      ],
+      "teachers": [
+        "Yañez, Paulina Celia"
+      ]
+    },
+    {
+      "code": "296",
+      "name": "Producción Com. para la Intervención",
+      "term": "2do Cuatrimestre",
+      "year": "4to Año",
+      "careerCode": "59",
+      "core": true,
+      "prereqCursar": [],
+      "prereqRendir": [
+        "292 [A]"
+      ],
+      "teachers": [
+        "Pascual, Carlos"
+      ]
+    },
+    {
+      "code": "298",
+      "name": "Comunicación en el Tercer Sector",
+      "term": "2do Cuatrimestre",
+      "year": "4to Año",
+      "careerCode": "59",
+      "core": true,
+      "prereqCursar": [],
+      "prereqRendir": [
+        "282 [A]"
+      ],
+      "teachers": [
+        "Quiroga, César Rafael"
+      ]
+    },
+    {
+      "code": "299",
+      "name": "Organizaciones y Gestión de Redes",
+      "term": "2do Cuatrimestre",
+      "year": "4to Año",
+      "careerCode": "59",
+      "core": true,
+      "prereqCursar": [],
+      "prereqRendir": [
+        "292 [A]"
+      ],
+      "teachers": [
+        "Asaad, Elías Claudio Roberto"
+      ]
+    },
+    {
+      "code": "295",
+      "name": "Taller de Análisis, Int. y Práctica IV (Institucional)",
+      "term": "Anual",
+      "year": "4to Año",
+      "careerCode": "59",
+      "core": true,
+      "prereqCursar": [],
+      "prereqRendir": [
+        "288 [A]",
+        "6144 [A]"
+      ],
+      "teachers": [
+        "Yañez, Paulina Celia",
+        "Galimberti, Silvina Analía"
+      ]
+    },
+    {
+      "code": "300",
+      "name": "Trabajo Final de Licenciatura (Institucional)",
+      "term": "1er Cuatrimestre",
+      "year": "5to Año",
+      "careerCode": "59",
+      "core": true,
+      "prereqCursar": [],
+      "prereqRendir": [
+        "Plan 1 a 4 completo [A]"
+      ],
+      "teachers": [
+        "Equipo de Cátedra TF Institucional"
+      ]
+    },
+    {
+      "code": "281",
+      "name": "Inglés",
+      "term": "1er Cuatrimestre",
+      "year": "5to Año",
+      "careerCode": "58",
+      "core": true,
+      "prereqCursar": [],
+      "prereqRendir": [],
+      "teachers": [
+        "González, Virginia"
+      ]
+    }
+  ]
+}

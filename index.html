@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CUBOT - Asistente Virtual | Ciencias de la Comunicación UNRC</title>
+    <meta name="description" content="Asistente conversacional oficial del Departamento de Ciencias de la Comunicación de la Universidad Nacional de Río Cuarto. Consulta horarios, docentes, correos y normativa.">
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Encabezado Minimalista -->
+        <header class="app-header">
+            <div class="brand">
+                <div class="bot-avatar header-icon">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="3" y="6" width="18" height="12" rx="3" fill="#2563eb" />
+                        <circle cx="8.5" cy="11.5" r="1.5" fill="#ffffff" />
+                        <circle cx="15.5" cy="11.5" r="1.5" fill="#ffffff" />
+                        <path d="M9 15H15" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" />
+                        <path d="M12 2V6" stroke="#2563eb" stroke-width="2" stroke-linecap="round" />
+                        <circle cx="12" cy="2" r="1" fill="#2563eb" />
+                    </svg>
+                </div>
+                <div class="brand-info">
+                    <h1>CUBOT</h1>
+                    <span class="badge-dept">Depto. de Ciencias de la Comunicación • UNRC</span>
+                </div>
+            </div>
+            <p class="header-description">
+                Tu asistente virtual del Departamento de Ciencias de la Comunicación. Preguntame sobre horarios, docentes, correos electrónicos, calendario académico, planes de estudio y otra información oficial.
+            </p>
+        </header>
+
+        <!-- Interfaz Principal del Chat -->
+        <main class="chat-container">
+            <div class="messages-list" id="messagesList">
+                <!-- Mensaje de Bienvenida Inicial -->
+                <div class="message-row bot-row">
+                    <div class="bot-avatar">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="3" y="6" width="18" height="12" rx="3" fill="#ffffff" />
+                            <circle cx="8.5" cy="11.5" r="1.5" fill="#2563eb" />
+                            <circle cx="15.5" cy="11.5" r="1.5" fill="#2563eb" />
+                            <path d="M9 15H15" stroke="#2563eb" stroke-width="1.5" stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <div class="message-bubble bot-bubble">
+                        <div class="welcome-title">¡Hola! Soy CUBOT 👋</div>
+                        <p>Estoy para ayudarte a encontrar información oficial del Departamento de Ciencias de la Comunicación.</p>
+                        <p>Podés consultarme sobre horarios, docentes, correos electrónicos, planes de estudio, calendario académico y normativa estudiantil.</p>
+                        
+                        <!-- Chips de Sugerencia con Datos Reales -->
+                        <div class="chips-container">
+                            <button class="chip-btn" onclick="sendSuggestedQuery('¿Cuál es el correo del profesor Fabián Giusiano?')">
+                                📧 ¿Cuál es el correo de un docente?
+                            </button>
+                            <button class="chip-btn" onclick="sendSuggestedQuery('¿Cuál es el horario de Lenguaje y Realización Sonora?')">
+                                🕒 ¿Cuál es el horario de una materia?
+                            </button>
+                            <button class="chip-btn" onclick="sendSuggestedQuery('¿Cuándo empieza el primer cuatrimestre 2026?')">
+                                📅 Calendario académico
+                            </button>
+                            <button class="chip-btn" onclick="sendSuggestedQuery('Plan de estudios de Periodismo')">
+                                📚 Plan de estudios
+                            </button>
+                            <button class="chip-btn" onclick="sendSuggestedQuery('¿Cuál es el régimen de asistencia para regularizar?')">
+                                📄 Régimen del estudiante
+                            </button>
+                            <button class="chip-btn" onclick="sendSuggestedQuery('¿Quiénes dictan Fotografía I?')">
+                                👩‍🏫 ¿Quién dicta una asignatura?
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Indicador de Carga -->
+            <div class="loading-indicator" id="loadingIndicator" style="display: none;">
+                <div class="bot-avatar small-avatar">🤖</div>
+                <div class="loading-bubble">
+                    <span class="spinner"></span>
+                    <span>CUBOT está consultando la documentación...</span>
+                </div>
+            </div>
+
+            <!-- Caja de Entrada de Texto -->
+            <div class="input-area">
+                <form id="chatForm" onsubmit="handleFormSubmit(event)">
+                    <textarea 
+                        id="userInput" 
+                        placeholder="Escribí tu consulta aquí (ej: ¿Cuál es el mail de Ana Pérez?)..." 
+                        rows="1" 
+                        onkeydown="handleKeyDown(event)"
+                        required></textarea>
+                    <button type="submit" id="sendBtn" title="Enviar consulta">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="22" y1="2" x2="11" y2="13"></line>
+                            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                        </svg>
+                    </button>
+                </form>
+                <div class="footer-note">
+                    CUBOT responde exclusivamente con información de la documentación oficial del Depto. de Ciencias de la Comunicación UNRC.
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Scripts de la aplicación -->
+    <script src="bot.js"></script>
+    <script>
+        // Inicializar motor CUBOT al cargar la página
+        document.addEventListener('DOMContentLoaded', () => {
+            window.cubotEngine.init();
+        });
+
+        const chatForm = document.getElementById('chatForm');
+        const userInput = document.getElementById('userInput');
+        const messagesList = document.getElementById('messagesList');
+        const loadingIndicator = document.getElementById('loadingIndicator');
+
+        // Auto-ajuste de altura del textarea
+        userInput.addEventListener('input', () => {
+            userInput.style.height = 'auto';
+            userInput.style.height = (userInput.scrollHeight) + 'px';
+        });
+
+        function handleKeyDown(event) {
+            if (event.key === 'Enter' && !event.shiftKey) {
+                event.preventDefault();
+                handleFormSubmit(event);
+            }
+        }
+
+        function sendSuggestedQuery(queryText) {
+            userInput.value = queryText;
+            userInput.style.height = 'auto';
+            handleFormSubmit(new Event('submit'));
+        }
+
+        async function handleFormSubmit(event) {
+            event.preventDefault();
+            const text = userInput.value.trim();
+            if (!text) return;
+
+            // Renderizar mensaje del usuario
+            appendMessage(text, 'user');
+            userInput.value = '';
+            userInput.style.height = 'auto';
+
+            // Mostrar indicador de carga
+            showLoading(true);
+            scrollToBottom();
+
+            // Simular respuesta rápida con fluidez visual
+            setTimeout(() => {
+                const response = window.cubotEngine.processQuery(text);
+                showLoading(false);
+                appendMessage(response.text, 'bot', response.source);
+                scrollToBottom();
+            }, 600);
+        }
+
+        function appendMessage(text, sender, source = null) {
+            const row = document.createElement('div');
+            row.className = `message-row ${sender}-row`;
+
+            if (sender === 'user') {
+                row.innerHTML = `
+                    <div class="message-bubble user-bubble">
+                        ${escapeHtml(text)}
+                    </div>
+                `;
+            } else {
+                let formattedContent = parseMarkdown(text);
+                let sourceBadge = source ? `<div class="source-badge">📄 Fuente: ${escapeHtml(source)}</div>` : '';
+                
+                row.innerHTML = `
+                    <div class="bot-avatar">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="3" y="6" width="18" height="12" rx="3" fill="#ffffff" />
+                            <circle cx="8.5" cy="11.5" r="1.5" fill="#2563eb" />
+                            <circle cx="15.5" cy="11.5" r="1.5" fill="#2563eb" />
+                            <path d="M9 15H15" stroke="#2563eb" stroke-width="1.5" stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <div class="message-bubble bot-bubble">
+                        ${formattedContent}
+                        ${sourceBadge}
+                    </div>
+                `;
+            }
+
+            messagesList.appendChild(row);
+        }
+
+        function showLoading(visible) {
+            loadingIndicator.style.display = visible ? 'flex' : 'none';
+        }
+
+        function scrollToBottom() {
+            messagesList.scrollTop = messagesList.scrollHeight;
+        }
+
+        function escapeHtml(str) {
+            return str.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+        }
+
+        // Conversor liviano de Markdown a HTML
+        function parseMarkdown(md) {
+            let html = md;
+            // Código en bloque / inline
+            html = html.replace(/`([^`]+)`/g, '<code>$1</code>');
+            // Negrita
+            html = html.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+            // Cursiva
+            html = html.replace(/_([^_]+)_/g, '<em>$1</em>');
+            // Viñetas de listas
+            html = html.replace(/^\* (.*$)/gim, '<li>$1</li>');
+            html = html.replace(/^  - (.*$)/gim, '<li class="sub-item">$1</li>');
+            html = html.replace(/(<li>.*<\/li>)/sim, '<ul>$1</ul>');
+            // Párrafos
+            html = html.replace(/\n\n/g, '<br><br>');
+            return html;
+        }
+    </script>
+</body>
+</html>

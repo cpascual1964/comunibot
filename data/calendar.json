@@ -1,0 +1,136 @@
+{
+  "resolution": "Resolución C.D. N° 569/2025 - Facultad de Ciencias Humanas UNRC",
+  "academicYear": "Ciclo Lectivo 2026",
+  "events": [
+    {
+      "period": "01/12/2025 al 06/02/2026",
+      "title": "Pre-Inscripción on-line",
+      "description": "Aspirantes a carreras de la Facultad de Ciencias Humanas (extensible de forma excepcional hasta 20/02/2026 según Res CS 433/25)."
+    },
+    {
+      "period": "01/12/2025 al 20/02/2026",
+      "title": "Inscripción on-line",
+      "description": "Inscripción definitiva de aspirantes a carreras de la Facultad (extensible excepcionalmente hasta 27/02/2026)."
+    },
+    {
+      "period": "04/02/2026 al 31/03/2026",
+      "title": "Censo y Reinscripción",
+      "description": "Período obligatorio de censo y reinscripción para estudiantes efectivos."
+    },
+    {
+      "period": "09/02/2026 al 06/03/2026",
+      "title": "Actividades de Ingreso",
+      "description": "Actividades de ingreso a las carreras de la Facultad de Ciencias Humanas."
+    },
+    {
+      "period": "09/02 al 19/02/2026",
+      "title": "Inscripciones Exámenes 1° Llamado Feb-Mar",
+      "description": "Inscripciones on-line para el primer llamado del turno de exámenes febrero-marzo."
+    },
+    {
+      "period": "18/02 al 24/02/2026",
+      "title": "Primer Llamado Exámenes Generales Feb-Mar",
+      "description": "Desarrollo del primer llamado de exámenes generales de febrero-marzo."
+    },
+    {
+      "period": "25/02 al 03/03/2026",
+      "title": "Inscripciones Exámenes 2° Llamado Feb-Mar",
+      "description": "Inscripciones on-line para el segundo llamado del turno de exámenes febrero-marzo."
+    },
+    {
+      "period": "02/03 al 06/03/2026",
+      "title": "Segundo Llamado Exámenes Generales Feb-Mar",
+      "description": "Desarrollo del segundo llamado de exámenes generales de febrero-marzo."
+    },
+    {
+      "period": "09/03 al 17/03/2026",
+      "title": "Inscripciones Exámenes 3° Llamado Feb-Mar",
+      "description": "Inscripciones on-line para el tercer llamado del turno de exámenes febrero-marzo."
+    },
+    {
+      "period": "16/03 al 20/03/2026",
+      "title": "Tercer Llamado Exámenes Generales Feb-Mar",
+      "description": "Desarrollo del tercer llamado de exámenes generales de febrero-marzo."
+    },
+    {
+      "period": "23 de Marzo de 2026",
+      "title": "Inicio del Primer Cuatrimestre",
+      "description": "Comienzo oficial del dictado de clases del primer cuatrimestre para todas las carreras."
+    },
+    {
+      "period": "23/03 al 10/04/2026",
+      "title": "Inscripción a Materias 1° Cuatrimestre y Anuales",
+      "description": "Inscripción on-line para cursar asignaturas anuales, del primer cuatrimestre, semestrales y bimestrales de estudiantes efectivos."
+    },
+    {
+      "period": "Hasta el 15/05/2026",
+      "title": "Límite entrega Secundario Completo",
+      "description": "Plazo final para la entrega de constancia de estudios secundarios completos (sin adeudar materias)."
+    },
+    {
+      "period": "11/05 al 17/05/2026",
+      "title": "Inscripciones Exámenes Turno Mayo",
+      "description": "Inscripciones on-line para el turno especial de exámenes de mayo."
+    },
+    {
+      "period": "18/05 al 22/05/2026",
+      "title": "Turno Mayo Exámenes Generales",
+      "description": "Desarrollo de las mesas de exámenes generales del turno de mayo."
+    },
+    {
+      "period": "26 de Junio de 2026",
+      "title": "Finalización del Primer Cuatrimestre",
+      "description": "Carga en SIAL y entrega digital de condiciones finales de cursado de asignaturas del primer cuatrimestre."
+    },
+    {
+      "period": "06/07 al 17/07/2026",
+      "title": "Receso de Invierno",
+      "description": "Vacaciones de invierno sin actividades académicas lectivas."
+    },
+    {
+      "period": "22/06 al 30/06/2026",
+      "title": "Inscripciones Exámenes 1° Llamado Jul-Ago",
+      "description": "Inscripciones on-line para el primer llamado del turno julio-agosto."
+    },
+    {
+      "period": "29/06 al 03/07/2026",
+      "title": "Primer Llamado Exámenes Generales Jul-Ago",
+      "description": "Primer llamado de exámenes del turno julio-agosto."
+    },
+    {
+      "period": "22/07 al 28/07/2026",
+      "title": "Inscripciones Exámenes 2° Llamado Jul-Ago",
+      "description": "Inscripciones on-line para el segundo llamado del turno julio-agosto."
+    },
+    {
+      "period": "27/07 al 31/07/2026",
+      "title": "Segundo Llamado Exámenes Generales Jul-Ago",
+      "description": "Segundo llamado de exámenes del turno julio-agosto."
+    },
+    {
+      "period": "29/07 al 04/08/2026",
+      "title": "Inscripciones Exámenes 3° Llamado Jul-Ago",
+      "description": "Inscripciones on-line para el tercer llamado del turno julio-agosto."
+    },
+    {
+      "period": "03/08 al 07/08/2026",
+      "title": "Tercer Llamado Exámenes Generales Jul-Ago",
+      "description": "Tercer llamado de exámenes del turno julio-agosto."
+    },
+    {
+      "period": "10 de Agosto de 2026",
+      "title": "Inicio del Segundo Cuatrimestre",
+      "description": "Comienzo oficial del dictado de clases del segundo cuatrimestre 2026."
+    },
+    {
+      "period": "10/08 al 28/08/2026",
+      "title": "Inscripción a Materias 2° Cuatrimestre",
+      "description": "Inscripción on-line para materias del segundo cuatrimestre."
+    },
+    {
+      "period": "20/11/2026",
+      "title": "Finalización del Segundo Cuatrimestre",
+      "description": "Cierre de clases del segundo cuatrimestre 2026."
+    }
+  ]
+}

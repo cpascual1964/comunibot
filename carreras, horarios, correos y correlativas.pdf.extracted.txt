@@ -1,0 +1,418 @@
+--- PÁGINA 1 ---
+
+CONTEXTO INSTITUCIONAL:
+- Institución: Universidad Nacional de Río Cuarto (UNRC) - Facultad de Ciencias Humanas.
+- Ubicación: Ruta Nacional 36, KM. 601, Río Cuarto, Córdoba, Argentina.
+- Marco Normativo: Planes de Estudio 2021; Resolución C.D. N° 569/2025.
+CARRERAS CUBIERTAS:
+1. Licenciatura en Diseño, Producción y Realización Audiovisual (Código 58).
+2. Licenciatura en Periodismo (Código 57).
+3. Licenciatura en Comunicación Institucional y Desarrollo (Código 59).
+REGLAS DE NEGOCIO Y VALIDACIÓN:
+- Condición [R] (Regularizada): Habilita al estudiante a CURSAR la asignatura correlativa superior. Requiere
+80% de asistencia y parciales aprobados.
+- Condición [A] (Aprobada): Habilita al estudiante a RENDIR el examen final de la asignatura correlativa. Se
+obtiene por examen final o promoción.
+- Interpretación de guiones (-): Indica que la asignatura no posee correlativas previas requeridas.
+- Trabajo Final de Licenciatura: Requiere la aprobación [A] de todas las materias de 1.º a 4.º año.
+INSTRUCCIONES DE RESPUESTA:
+1. Sé formal, profesional, amable y directo.
+2. Cuando te pregunten por una materia, aclara siempre: Código, Período, Carrera(s) donde se dicta, Correla -
+tivas ([R] y [A]) y Docente a cargo con su email de contacto.
+3. Si la pregunta es sobre el calendario académico, indica la fecha exacta con claridad.
+4. Si falta información o el dato no figura en la base (ej. “Dato no disponible en fuente”), acláralo expresa -
+mente sin inventar datos.
+### II. Oferta Académica y Correlatividades por Carrera
+#### 1. Licenciatura en Diseño, Producción y Realización Audiovisual (Cód. 58)
+* **Primer Año:**
+* `202` Introducción a los Procesos Tecnológicos (1er C, OB) | Correlativas: Ninguna | Docentes: Pascual,
+Carlos; Schiavo, Carina; Casaux, Carolina.
+* `203` Fotografía I (1er C, OB) | Correlativas: Ninguna | Docentes: Asaad, Elías Claudio Roberto; Spinazzo -
+la, María Marta; Savino, Ana Carolina; Petenatti, Camila.
+* `204` Estructuras y Dinámicas de la Soc. Contemp. (1er C, OB) | Correlativas: Ninguna | Docente: Balboa,
+María Marta.
+* `246` Lenguaje y Realización Sonora (1er C, OB) | Correlativas: Ninguna | Docente: Giusiano, Fabián Luis.
+* `205` Lenguajes y Discursividad Social (2do C, OB) | Correlativas: Ninguna | Docentes: Bosco, Marcela Lis;
+Coleff, Amir.
+* `206` Géneros y Redacción Periodísticas (2do C, OB) | Correlativas: Cursar: 203 [R] | Rendir: 203 [A] |
+
+--- PÁGINA 2 ---
+
+Docentes: Hurtado, Agustín; Evaristi, Franco.
+* `208` Fotografía II (2do C, OB) | Correlativas: Cursar: 203 [R] | Rendir: 203 [A] | Docentes: Spinazzola,
+María Marta; Savino, Ana Carolina; Petenatti, Camila.
+* `222` Comunicación Visual (2do C, OB) | Correlativas: Cursar: 200 [R] | Rendir: 200 [A] | Docentes: Spina -
+zzola, María Marta; Schiavo, Carina.
+* `200` Introducción a la Teoría de la Comunicación (Anual, OB) | Correlativas: Ninguna | Docentes: Rusco -
+ni, Carlos Alberto; Demarchi, Paola Vanesa.
+* `201` Lengua y Comunicación (Anual, OB) | Correlativas: Ninguna | Docentes: Da Costa, Osvaldo José;
+Bosco, Marcela Lis; Steigerwald, Alejandra.
+* `266` Taller de Análisis, Int. y Práctica I (Anual, OB) | Correlativas: Cursar: 203 [R] | Rendir: 203 [A] | Do -
+centes: Milani, María Teresa; Giusiano, Fabián Luis.
+* **Segundo Año:**
+* `211` Hist. y Crítica de Tec. y Sist. de Com. (1er C, OB) | Correlativas: Ninguna | Docente: D’Andrea, Alda -
+na.
+* `213` Dimensiones Subjetivas de la Comunicación (1er C, OB) | Correlativas: Cursar: 200 [R] | Rendir: 200
+[A] | Docentes: Quiroga, César Rafael; Galimberti, Silvina Analía.
+* `214` Taller de Prod. y Real. Audiovisual (1er C, OB) | Correlativas: Cursar: 203 [R] | Rendir: 203 [A] | Do -
+centes: Altamirano, Marcos David; Grünig, Ana Karen.
+* `247` Taller de Prod. y Real. Radiofónica (1er C, OB) | Correlativas: Ninguna | Docentes: Da Costa, Osval -
+do José; Giusiano, Fabián Luis; Callejón, Pablo.
+* `248` Producción en Sonido y Musicalización (1er C, OB) | Correlativas: Cursar: 246 [R] | Rendir: 246 [A] |
+Docentes: Giusiano, Fabián Luis; Campi, Victoria.
+* `212` Dimensiones Sociales de la Comunicación (2do C, OB) | Correlativas: Cursar: 200 [R] | Rendir: 200
+[A] | Docentes: Monteiro, Ramón; Steigerwald, Alejandra.
+* `215` Gestión de Proyectos Comunicacionales (2do C, OB) | Correlativas: Cursar: 204 [R] | Rendir: 204 [A]
+| Docentes: Yañez, Paulina Celia; Galimberti, Silvina Analía; Pugliese Solivellas, Verónica.
+
+--- PÁGINA 3 ---
+
+* `216` Taller de Prod. y Real. Televisiva (2do C, OB) | Correlativas: Cursar: 214 [R] | Rendir: 214 [A] | Do -
+centes: Rosa, Claudio Ariel; Grünig, Ana Karen.
+* `249` Taller de Realización I (2do C, OB) | Correlativas: Cursar: 202 [R], 222 [R] | Rendir: 202 [A], 222 [A]
+| Docentes: Spinazzola, María Marta; Campi, Victoria.
+* `250` Guion y Narrativa (2do C, OB) | Correlativas: Cursar: 201 [R], 205 [R] | Rendir: 201 [A], 205 [A] |
+Docentes: Altamirano, Marcos David; Rosa, Claudio Ariel; Ceppa, Patricia.
+* `251` Tecnología Digital (2do C, OB) | Correlativas: Cursar: 202 [R] | Rendir: 202 [A] | Docentes: Pascual,
+Carlos; Thüer, Sebastian Luis; Schiavo, Carina.
+* `267` Taller de Análisis, Int. y Práctica II (Anual, OB) | Correlativas: Cursar: 266 [R] | Rendir: 266 [A] |
+Docente: Rosa, Claudio Ariel.
+* **Tercer Año:**
+* `252` Análisis del Discurso Audiovisual (1er C, OB) | Correlativas: Cursar: 205 [R], 214 [R] | Rendir: 205
+[A], 214 [A] | Docentes: Asaad, Elías Claudio Roberto; Grünig, Ana Karen; Savino, Ana Carolina.
+* `224` Dimensiones Culturales de la Com. (1er C, OB) | Correlativas: Cursar: 212 [R] | Rendir: 212 [A] |
+Docentes: Milani, María Teresa; Coleff, Amir.
+* `254` Comunicación Digital Interactiva (1er C, OB) | Correlativas: Cursar: 251 [R] | Rendir: 251 [A] | Do -
+centes: Asaad, Elías Claudio Roberto; Thüer, Sebastian Luis.
+* `255` Producción Audiovisual (1er C, OB) | Correlativas: Cursar: 214 [R], 250 [R] | Rendir: 250 [A] | Do -
+centes: Rosa, Claudio Ariel; Altamirano, Marcos David.
+* `256` Taller de Realización II (1er C, OB) | Correlativas: Cursar: 249 [R] | Rendir: 249 [A] | Docente: Alta -
+mirano, Marcos David.
+* `225` Economía y Política de la Com. (2do C, OB) | Correlativas: Ninguna | Docentes: Cantú, Ariadna
+Laura; Demarchi, Paola Vanesa.
+* `253` Producción Televisiva (2do C, OB) | Correlativas: Cursar: 216 [R], 250 [R] | Rendir: 216 [A], 250 [A] |
+Docentes: Rosa, Claudio Ariel; Altamirano, Marcos David.
+* `6139` Metodología de la Inv. Social I (Anual, OB) | Correlativas: Ninguna | Docentes: Cantú, Ariadna Lau -
+
+--- PÁGINA 4 ---
+
+ra; Milani, María Teresa.
+* `268` Taller de Análisis, Int. y Práctica III (Anual, OB) | Correlativas: Cursar: 267 [R] | Rendir: 267 [A] |
+Docente: Asaad, Elías Claudio Roberto.
+* **Cuarto Año:**
+* `232` Problemas y Debates en Estudios de Com. (1er C, OB) | Correlativas: Cursar: 224 [R] | Rendir: 224
+[A] | Docentes: Cantú, Ariadna Laura; Bosco, Marcela Lis.
+* `6144` Metodología de la Inv. Social II (1er C, OB) | Correlativas: Cursar: 6139 [R] | Rendir: 6139 [A] |
+Docentes: Rusconi, Carlos Alberto; Demarchi, Paola Vanesa.
+* `257` Taller de Radio (1er C, OB) | Correlativas: Cursar: 247 [R] | Rendir: 247 [A] | Docente: Giusiano,
+Fabián Luis.
+* `307` Problemática del Campo Profesional (2do C, OB) | Correlativas: Ninguna | Docente: Asaad, Elías
+Claudio Roberto.
+* `6138` Ética, Comunicación y Derecho (2do C, OB) | Correlativas: Ninguna | Docentes: Molina, Susana
+Beatriz; Hirch, Lucas.
+* `231` Diseño Editorial (2do C, OB) | Correlativas: Cursar: 222 [R] | Rendir: 222 [A] | Docentes: Pascual,
+Carlos; Molina, Susana Beatriz.
+* `258` Taller de Realización III (2do C, OB) | Correlativas: Cursar: 256 [R] | Rendir: 256 [A] | Docentes:
+Asaad, Elías Claudio Roberto; Pascual, Carlos; Petenatti, Camila.
+* `259` Taller de Prod. Interactiva para Redes (2do C, OB) | Correlativas: Cursar: 254 [R] | Rendir: 254 [A] |
+Docentes: Asaad, Elías Claudio Roberto; Thüer, Sebastian Luis.
+* `269` Taller de Análisis, Int. y Práctica IV (Anual, OB) | Correlativas: Cursar: 268 [R], 6139 [R] | Rendir:
+268 [A], 6139 [A] | Docentes: Asaad, Elías Claudio Roberto; Grünig, Ana Karen.
+* **Quinto Año:**
+* `281` Inglés (1er C, OB) | Correlativas: Ninguna | Docente: González, Virginia.
+* `265` Trabajo Final de Licenciatura (1er C, OB) | Correlativas: Cursar: 232 [R], 269 [R], 6144 [R] | Rendir:
+
+--- PÁGINA 5 ---
+
+Plan 1 a 4 completo [A] | Equipo de Cátedra TF Audiovisual.
+* **Optativas:** Taller de Imagen Publicitaria (`260`), Taller de Tecnología de la Comunicación y la Educa -
+ción (`261`), Taller de Realización Documental (`262`), Taller de Comunicación Publicitaria (`263`), Taller
+de Integración de Narrativa Ficcional (`264`).
+---
+#### 2. Licenciatura en Periodismo (Cód. 57)
+* **Primer Año:**
+* `202` Introducción a los Procesos Tecnológicos (1er C, OB) | Docentes: Pascual, Carlos; Schiavo, Carina;
+Casaux, Carolina.
+* `203` Fotografía I (1er C, OB) | Docentes: Asaad, Elías Claudio Roberto; Spinazzola, María Marta; Savino,
+Ana Carolina; Petenatti, Camila.
+* `204` Estructuras y Dinámicas de la Soc. Contemp. (1er C, OB) | Docente: Balboa, María Marta.
+* `209` Historia Sociopolítica Contemporánea (1er C, OB) | Docentes: Antúnez, Damián H.; Hirch, Lucas.
+* `205` Lenguajes y Discursividad Social (2do C, OB) | Docentes: Bosco, Marcela Lis; Coleff, Amir.
+* `206` Géneros y Redacción Periodísticas (2do C, OB) | Docentes: Hurtado, Agustín; Evaristi, Franco.
+* `210` Historia del Periodismo (2do C, OB) | Docentes: Da Costa, Osvaldo José; Hurtado, Agustín.
+* `200` Introducción a la Teoría de la Comunicación (Anual, OB) | Docentes: Rusconi, Carlos Alberto; De -
+marchi, Paola Vanesa.
+* `201` Lengua y Comunicación (Anual, OB) | Docentes: Da Costa, Osvaldo José; Bosco, Marcela Lis; Stei -
+gerwald, Alejandra.
+* `207` Taller de Análisis, Int. y Práctica I (Anual, OB) | Docentes: Hurtado, Agustín; Evaristi, Franco; Rusco -
+ni, Carlos Alberto; Demarchi, Paola Vanesa.
+
+--- PÁGINA 6 ---
+
+* **Segundo Año:**
+* `211` Hist. y Crítica de Tec. y Sist. de Com. (1er C, OB) | Docente: D’Andrea, Aldana.
+* `213` Dimensiones Subjetivas de la Comunicación (1er C, OB) | Correlativas: Cursar: 200 [R] | Rendir: 200
+[A] | Docentes: Quiroga, César Rafael; Galimberti, Silvina Analía.
+* `214` Taller de Prod. y Real. Audiovisual (1er C, OB) | Correlativas: Cursar: 203 [R] | Rendir: 203 [A] | Do -
+centes: Altamirano, Marcos David; Grünig, Ana Karen.
+* `217` Taller de Prod. y Real. Radiofónica (1er C, OB) | Correlativas: Rendir: 210 [A] | Docentes: Da Costa,
+Osvaldo José; Giusiano, Fabián Luis; Callejón, Pablo.
+* `219` Producción Periodística (1er C, OB) | Correlativas: Cursar: 210 [R] | Docentes: Vaca Narvaja, Her -
+nán; Fara, Alejandro Bautista.
+* `220` Taller de Periodismo Informativo (1er C, OB) | Correlativas: Cursar: 206 [R] | Rendir: 206 [A] | Do -
+centes: Vaca Narvaja, Hernán; Fara, Alejandro Bautista.
+* `212` Dimensiones Sociales de la Comunicación (2do C, OB) | Correlativas: Cursar: 200 [R] | Rendir: 200
+[A] | Docentes: Monteiro, Ramón; Steigerwald, Alejandra.
+* `215` Gestión de Proyectos Comunicacionales (2do C, OB) | Correlativas: Cursar: 204 [R] | Rendir: 204 [A]
+| Docentes: Yañez, Paulina Celia; Galimberti, Silvina Analía; Pugliese Solivellas, Verónica.
+* `216` Taller de Prod. y Real. Televisiva (2do C, OB) | Correlativas: Cursar: 214 [R] | Rendir: 214 [A] | Do -
+centes: Rosa, Claudio Ariel; Grünig, Ana Karen.
+* `221` Taller de Prod. Periodística Prensa y Digital (2do C, OB) | Correlativas: Cursar: 206 [R] | Rendir: 206
+[A] | Docentes: Hurtado, Agustín; Audrito, Gloria Denise; Steigerwald, Alejandra.
+* `222` Comunicación Visual (2do C, OB) | Docentes: Spinazzola, María Marta; Schiavo, Carina.
+* `218` Taller de Análisis, Int. y Práctica II (Anual, OB) | Correlativas: Cursar: 207 [R] | Rendir: 207 [A] |
+Docente: Vaca Narvaja, Hernán.
+* **Tercer Año:**
+* `223` Análisis del Discurso (1er C, OB) | Correlativas: Cursar: 205 [R], 201 [R] | Rendir: 205 [A] | Docen -
+
+--- PÁGINA 7 ---
+
+tes: Rusconi, Carlos Alberto; Hirch, Lucas.
+* `224` Dimensiones Culturales de la Com. (1er C, OB) | Correlativas: Cursar: 212 [R] | Rendir: 212 [A] |
+Docentes: Milani, María Teresa; Coleff, Amir.
+* `227` Periodismo de Investigación (1er C, OB) | Correlativas: Cursar: 219 [R] | Rendir: 219 [A] | Docentes:
+Vaca Narvaja, Hernán; Leiggener, Carlos.
+* `228` Taller de Prod. Periodística Radiofónica (1er C, OB) | Correlativas: Cursar: 217 [R] | Rendir: 217 [A] |
+Docentes: Da Costa, Osvaldo José; Evaristi, Franco; Callejón, Pablo.
+* `229` Hist. y Crítica del Pensamiento Pol. y Econ. (1er C, OB) | Correlativas: Cursar: 209 [R] | Rendir: 209
+[A] | Docentes: Antúnez, Damián H.; Hirch, Lucas.
+* `225` Economía y Política de la Com. (2do C, OB) | Docentes: Cantú, Ariadna Laura; Demarchi, Paola
+Vanesa.
+* `230` Periodismo de Análisis y Opinión (2do C, OB) | Correlativas: Cursar: 220 [R] | Rendir: 220 [A] | Do -
+centes: Fara, Alejandro Bautista; Leiggener, Carlos.
+* `231` Diseño Editorial (2do C, OB) | Correlativas: Cursar: 222 [R] | Rendir: 222 [A] | Docentes: Pascual,
+Carlos; Molina, Susana Beatriz.
+* `6139` Metodología de la Inv. Social I (Anual, OB) | Docentes: Cantú, Ariadna Laura; Milani, María Teresa.
+* `226` Taller de Análisis, Int. y Práctica III (Anual, OB) | Correlativas: Cursar: 218 [R] | Rendir: 218 [A] |
+Docentes: Bosco, Marcela Lis; Molina, Susana Beatriz.
+* **Cuarto Año:**
+* `232` Problemas y Debates en Estudios de Com. (1er C, OB) | Correlativas: Cursar: 224 [R] | Rendir: 224
+[A] | Docentes: Cantú, Ariadna Laura; Bosco, Marcela Lis.
+* `6144` Metodología de la Inv. Social II (1er C, OB) | Correlativas: Cursar: 6139 [R] | Rendir: 6139 [A] |
+Docentes: Rusconi, Carlos Alberto; Demarchi, Paola Vanesa.
+* `235` Taller de Prod. Periodística Televisiva (1er C, OB) | Correlativas: Cursar: 216 [R] | Rendir: 216 [A] |
+Docentes: Callejón, Pablo; Audrito, Gloria Denise.
+
+--- PÁGINA 8 ---
+
+* `237` Opinión Pública (1er C, OB) | Correlativas: Cursar: 212 [R] | Rendir: 212 [A] | Docentes: Rusconi,
+Carlos Alberto; Rojo, Guillermo.
+* `233` Problemática del Campo Profesional (2do C, OB) | Docente: Demarchi, Paola Vanesa.
+* `6138` Ética, Comunicación y Derecho (2do C, OB) | Docentes: Molina, Susana Beatriz; Hirch, Lucas.
+* `236` Taller de Periodismo Multimedia (2do C, OB) | Correlativas: Cursar: 221 [R] | Rendir: 221 [A] | Do -
+centes: Hurtado, Agustín; Audrito, Gloria Denise.
+* `234` Taller de Análisis, Int. y Práctica IV (Anual, OB) | Correlativas: Cursar: 226 [R], 6139 [R] | Rendir:
+226 [A], 6139 [A] | Docentes: Demarchi, Paola Vanesa; Rusconi, Carlos Alberto.
+* **Quinto Año:**
+* `281` Inglés (1er C, OB) | Docente: González, Virginia.
+* `245` Trabajo Final de Licenciatura (1er C, OB) | Correlativas: Cursar: 232 [R], 234 [R], 6144 [R] | Rendir:
+Plan 1 a 4 completo [A] | Equipo de Cátedra TF Periodismo.
+* **Optativas y Electivas:** Periodismo Político (`238`), Periodismo Económico (`239`), Periodismo Cultu -
+ral y de Espectáculos (`240`), Periodismo Científico (`241`), Periodismo Internacional (`242`), Periodismo
+Institucional (`243`), Periodismo Deportivo (`244`).
+---
+#### 3. Licenciatura en Comunicación Institucional y Desarrollo (Cód. 59)
+* **Primer Año:**
+* `202` Introducción a los Procesos Tecnológicos (1er C, OB) | Docentes: Pascual, Carlos; Schiavo, Carina;
+Casaux, Carolina.
+* `203` Fotografía I (1er C, OB) | Docentes: Asaad, Elías Claudio Roberto; Spinazzola, María Marta; Savino,
+Ana Carolina; Petenatti, Camila.
+* `204` Estructuras y Dinámicas de la Soc. Contemp. (1er C, OB) | Docente: Balboa, María Marta.
+
+--- PÁGINA 9 ---
+
+* `282` Introducción a la Comunicación Organizacional (1er C, OB) | Docente: Balboa, María Marta.
+* `205` Lenguajes y Discursividad Social (2do C, OB) | Docentes: Bosco, Marcela Lis; Coleff, Amir.
+* `206` Géneros y Redacción Periodísticas (2do C, OB) | Docentes: Hurtado, Agustín; Evaristi, Franco.
+* `222` Comunicación Visual (2do C, OB) | Docentes: Spinazzola, María Marta; Schiavo, Carina.
+* `6143` Teoría del Desarrollo (2do C, OB) | Docentes: Carniglia, Edgardo Luis; Pugliese Solivellas, Verónica.
+* `200` Introducción a la Teoría de la Comunicación (Anual, OB) | Docentes: Rusconi, Carlos Alberto; De -
+marchi, Paola Vanesa.
+* `201` Lengua y Comunicación (Anual, OB) | Docentes: Da Costa, Osvaldo José; Bosco, Marcela Lis; Stei -
+gerwald, Alejandra.
+* `280` Taller de Análisis, Int. y Práctica I (Anual, OB) | Docente: Carniglia, Edgardo Luis.
+* **Segundo Año:**
+* `213` Dimensiones Subjetivas de la Comunicación (1er C, OB) | Correlativas: Rendir: 200 [A] | Docentes:
+Quiroga, César Rafael; Galimberti, Silvina Analía.
+* `214` Taller de Prod. y Real. Audiovisual (1er C, OB) | Correlativas: Rendir: 203 [A] | Docentes: Altamira -
+no, Marcos David; Grünig, Ana Karen.
+* `247` Taller de Prod. y Real. Radiofónica (1er C, OB) | Correlativas: Rendir: 202 [A] | Docentes: Da Costa,
+Osvaldo José; Giusiano, Fabián Luis; Callejón, Pablo.
+* `284` Sociología de las Organizaciones (1er C, OB) | Correlativas: Rendir: 204 [A] | Docentes: Monteiro,
+Ramón; Steigerwald, Alejandra.
+* `212` Dimensiones Sociales de la Comunicación (2do C, OB) | Correlativas: Rendir: 200 [A] | Docentes:
+Monteiro, Ramón; Steigerwald, Alejandra.
+* `215` Gestión de Proyectos Comunicacionales (2do C, OB) | Correlativas: Rendir: 204 [A] | Docentes: Ya -
+ñez, Paulina Celia; Galimberti, Silvina Analía; Pugliese Solivellas, Verónica.
+
+--- PÁGINA 10 ---
+
+* `216` Taller de Prod. y Real. Televisiva (2do C, OB) | Correlativas: Rendir: 214 [A] | Docentes: Rosa, Clau -
+dio Ariel; Grünig, Ana Karen.
+* `285` Comunicación en las Organizaciones (2do C, OB) | Correlativas: Rendir: 282 [A] | Docente: Balboa,
+María Marta.
+* `286` Comunicación, Empresa y Sist. Productivo (2do C, OB) | Correlativas: Rendir: 282 [A] | Docentes:
+Balboa, María Marta; Orlando, Julieta; Ficco Mesas, María Elisa.
+* `6139` Metodología de la Inv. Social I (Anual, OB) | Docentes: Cantú, Ariadna Laura; Milani, María Teresa.
+* `283` Taller de Análisis, Int. y Práctica II (Anual, OB) | Correlativas: Rendir: 280 [A] | Docentes: Monteiro,
+Ramón; Steigerwald, Alejandra.
+* **Tercer Año:**
+* `211` Hist. y Crítica de Tec. y Sist. de Com. (1er C, OB) | Docente: D’Andrea, Aldana.
+* `223` Análisis del Discurso (1er C, OB) | Correlativas: Rendir: 205 [A] | Docentes: Rusconi, Carlos Alberto;
+Hirch, Lucas.
+* `224` Dimensiones Culturales de la Com. (1er C, OB) | Correlativas: Rendir: 212 [A] | Docentes: Milani,
+María Teresa; Coleff, Amir.
+* `287` Comunicación Pública (1er C, OB) | Correlativas: Rendir: 282 [A] | Docente: Kenbel, Claudia Alejan -
+dra.
+* `6144` Metodología de la Inv. Social II (1er C, OB) | Correlativas: Rendir: 6139 [A] | Docentes: Rusconi,
+Carlos Alberto; Demarchi, Paola Vanesa.
+* `290` Planeamiento de la Comunicación (1er C, OB) | Correlativas: Rendir: 215 [A], 6143 [A] | Docentes:
+Yañez, Paulina Celia; Pugliese Solivellas, Verónica.
+* `225` Economía y Política de la Com. (2do C, OB) | Docentes: Cantú, Ariadna Laura; Demarchi, Paola
+Vanesa.
+* `289` Análisis Institucional (2do C, OB) | Correlativas: Rendir: 282 [A] | Docente: Quiroga, César Rafael.
+
+--- PÁGINA 11 ---
+
+* `291` Comunicación Comunitaria (2do C, OB) | Correlativas: Rendir: 212 [A], 282 [A] | Docentes: Galim -
+berti, Silvina Analía; Quiroga, César Rafael.
+* `292` Métodos y Herr. del Trabajo en Com. Inst. (2do C, OB) | Correlativas: Rendir: 282 [A] | Docente:
+Yañez, Paulina Celia.
+* `293` Comunicación y Desarrollo Social (2do C, OB) | Correlativas: Rendir: 6143 [A] | Docente: Antúnez,
+Damián H..
+* `288` Taller de Análisis, Int. y Práctica III (Anual, OB) | Correlativas: Rendir: 283 [A] | Docentes: Yañez,
+Paulina Celia; Balboa, María Marta.
+* **Cuarto Año:**
+* `232` Problemas y Debates en Estudios de Com. (1er C, OB) | Correlativas: Rendir: 224 [A] | Docentes:
+Cantú, Ariadna Laura; Bosco, Marcela Lis.
+* `297` Comunicación Política (1er C, OB) | Correlativas: Rendir: 225 [A] | Docente: Monteiro, Ramón.
+* `6153` Comunicación y Marketing (1er C, OB) | Correlativas: Rendir: 212 [A], 6139 [A] | Docente: Yañez,
+Paulina Celia.
+* `294` Problemática del Campo Profesional (2do C, OB) | Correlativas: Rendir: 215 [A] | Docente: Yañez,
+Paulina Celia.
+* `6138` Ética, Comunicación y Derecho (2do C, OB) | Docentes: Molina, Susana Beatriz; Hirch, Lucas.
+* `296` Producción Com. para la Intervención (2do C, OB) | Correlativas: Rendir: 292 [A] | Docente: Pas -
+cual, Carlos.
+* `298` Comunicación en el Tercer Sector (2do C, OB) | Correlativas: Rendir: 282 [A] | Docente: Quiroga,
+César Rafael.
+* `299` Organizaciones y Gestión de Redes (2do C, OB) | Correlativas: Rendir: 292 [A] | Docente: Asaad,
+Elías Claudio Roberto.
+* `295` Taller de Análisis, Int. y Práctica IV (Anual, OB) | Correlativas: Rendir: 288 [A], 6144 [A] | Docentes:
+Yañez, Paulina Celia; Galimberti, Silvina Analía.
+
+--- PÁGINA 12 ---
+
+* **Quinto Año:**
+* `281` Inglés (1er C, OB) | Docente: González, Virginia.
+* `300` Trabajo Final de Licenciatura (1er C, OB) | Correlativas: Rendir: Plan 1 a 4 completo [A] | Equipo de
+Cátedra TF Institucional.
+* **Optativas y Electivas:** Periodismo Institucional (`243`), Comunicación y Desarrollo Urbano (`301`),
+Introducción a la Teoría y Técnica de Grupos (`302`), Comunicación Estratégica (`303`), Comunicación y
+Salud (`304`), Comunicación y Desarrollo Rural (`305`), Comunicación y Educación (`306`).
+---
+### III. Directorio Docente Consolidado
+| Docente | DNI | Contacto Email | Asignaturas a Cargo / Participación |
+| --- | --- | --- | --- |
+| **Altamirano, Marcos David** | 25.490.702 | altamiranomarcos@gmail.com | 214, 250, 255, 256, 262
+|
+| **Antúnez, Damián H.** | 23.572.258 | antunezdam@gmail.com | 209, 229, 293
+|
+| **Asaad, Elías Claudio Roberto** | 16.529.949 | casaad@hum.unrc.edu.ar | 203, 252, 254, 258, 259, 268, 269,
+299, 307
+|
+| **Audrito, Gloria Denise** | 18.369.278 | deniseunrc@gmail.com | 263 (y colaboradora en 221, 235, 236)
+|
+| **Balboa, María Marta** | 26.708.812 | mariamartabalboa@gmail.com | 204, 282, 285, 286 (y colaboradora
+en 288)
+|
+| **Bosco, Marcela Lis** | 24.443.164 | mbosco@hum.unrc.edu.ar | 205, 226 (y colaboradora en 201, 232)
+|
+| **Callejón, Pablo** | 26.305.674 | callejonpablo@yahoo.com.ar | 235 (y colaborador en 217, 228, 247)
+|
+| **Campi, Victoria** | 34.884.407 | vickycampi.vc@gmail.com | Colaboradora en 248, 249
+|
+| **Cantú, Ariadna Laura** | 21.738.455 | acantu@hum.unrc.edu.ar | 225, 232, 6139
+|
+
+--- PÁGINA 13 ---
+
+| **Carniglia, Edgardo Luis** | 12.630.697 | ecarniglia@hum.unrc.edu.ar | 280, 301, 303, 6143, 6156
+|
+| **Casaux, Carolina** | 43.810.620 | mccasaux@hum.unrc.edu.ar | Colaboradora en 202
+|
+| **Coleff, Amir** | 37.166.656 | amircoleff@gmail.com | Colaborador en 205, 224
+|
+| **Da Costa, Osvaldo José** | 13.955.280 | odacosta@hum.unrc.edu.ar | 201, 217, 228
+|
+| **Demarchi, Paola Vanesa** | 30.538.215 | paolademarchi@gmail.com | 233, 234 (y colaboradora en 200,
+225, 6144)
+|
+| **Evaristi, Franco** | 27.424.916 | Francoevaristi@hotmail.com | 240 (y colaborador en 206, 207, 228)
+|
+| **Fara, Alejandro Bautista** | 21.406.993 | alejandrofara@yahoo.com.ar | 230, 242 (y colaborador en 219,
+220)
+|
+| **Galimberti, Silvina Analía** | 29.347.801 | silvinagalimberti@yahoo.com.ar | 291 (y colaboradora en 213,
+215, 295)
+|
+| **Giusiano, Fabián Luis** | 30.310.600 | fagiusiano@gmail.com | 246, 248, 257 (y colaborador en 247, 266)
+|
+| **González, Virginia** | Dato no disp. | vgonzalez@hum.unrc.edu.ar | 281 (Inglés)
+|
+| **Grünig, Ana Karen** | 32.680.438 | karengrunig@gmail.com | Colaboradora en 214, 216, 252, 269
+|
+| **Hirch, Lucas** | 30.771.265 | lucashirch@gmail.com | Colaborador en 209, 223, 229, 6138
+|
+| **Hurtado, Agustín** | 33.359.705 | agustinhurtado88@gmail.com | 206, 207, 221, 236, 244
+|
+| **Kenbel, Claudia Alejandra** | 28.813.597 | claudiakenbel@yahoo.com.ar | 287
+|
+| **Leiggener, Carlos** | 31.840.525 | carlosleiggener@hum.unrc.edu.ar | 239 (y colaborador en 227, 230)
+|
+| **Milani, María Teresa** | 24.521.796 | mmilani@hum.unrc.edu.ar | 224, 266 (y colaboradora en 6139)
+|
+| **Molina, Susana Beatriz** | 21.864.956 | susanabeatrizmolina@gmail.com | 210, 243, 6138 (y colaboradora
+en 226, 231)
+
+--- PÁGINA 14 ---
+
+|
+| **Monteiro, Ramón** | 14.624.584 | rmonteiro@hum.unrc.edu.ar | 212, 283, 284, 297
+|
+| **Pascual, Carlos** | 16.991.690 | cpascual@hum.unrc.edu.ar | 202, 231, 251, 296, 6159 (y colaborador en
+258)
+|
+| **Quiroga, César Rafael** | 18.432.589 | cquiroga@hum.unrc.edu.ar | 213, 289, 298 (y colaborador en 291)
+|
+| **Rojo, Guillermo** | 16.046.180 | grojo@exa.unrc.edu.ar | Colaborador en 237
+|
+| **Rosa, Claudio Ariel** | 23.266.298 | elclaurosa@gmail.com | 216, 247, 253, 255, 267 (y colaborador en 250)
+|
+| **Rusconi, Carlos Alberto** | 20.589.215 | crusconi@hum.unrc.edu.ar | 200, 223, 237, 260, 6144 (y colabora -
+dor en 207, 234)
+|
+| **Savino, Ana Carolina** | 24.333.261 | anacarolinasavino@gmail.com | Colaboradora en 203, 208, 252
+|
+| **Schiavo, Carina** | 42.695.280 | cschiavo@hum.unrc.edu.ar | Colaboradora en 202, 222, 251
+|
+| **Spinazzola, María Marta** | 27.548.081 | mspinazzola@hum.unrc.edu.ar | 208, 222, 249 (y colaboradora
+en 203)
+|
+| **Steigerwald, Alejandra** | 17.576.832 | asteigerwald@hum.unrc.edu.ar | Colaboradora en 201, 212, 221,
+283, 284
+|
+| **Thüer, Sebastian Luis** | 25.698.659 | sthuer@hum.unrc.edu.ar | Colaborador en 251, 254, 259
+|
+| **Vaca Narvaja, Hernán** | 20.380.223 | hernanvacanarvaja@gmail.com | 218, 219, 220, 227, 238
+|
+| **Yañez, Paulina Celia** | 31.104.378 | paulinacyanez@gmail.com | 215, 288, 290, 292, 294, 295, 6153, 6158
